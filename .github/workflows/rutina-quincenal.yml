@@ -13,10 +13,13 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout portfolio
+      # Desde el 2026-12-16 el artículo de la semana va a preproducción, no a la web
+      # real: Dirección lo revisa en gbt-preproduccion y lo lanza con el resto.
+      - name: Checkout portfolio (rama preproduccion)
         uses: actions/checkout@v5
         with:
           path: portfolio
+          ref: preproduccion
           token: ${{ secrets.REPOS_TOKEN }}
 
       - name: Checkout marca personal (puesto SEO y GEO)
@@ -73,15 +76,15 @@ jobs:
           node scripts/check-articles.mjs
           npm run build
 
-      - name: Commit y push del portfolio
+      - name: Commit y push del portfolio a preproducción
         working-directory: portfolio
         run: |
           if [ -n "$(git status --porcelain)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "github-actions[bot]@users.noreply.github.com"
             git add .
-            git commit -m "Artículo de la semana (rutina de los lunes, calendario de la batalla de keywords)"
-            git push
+            git commit -m "Artículo de la semana en preproducción (rutina de los lunes, calendario de la batalla de keywords)"
+            git push origin HEAD:preproduccion
           fi
 
       - name: Commit y push de marca personal
