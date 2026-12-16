@@ -29,7 +29,7 @@ Contratar una agencia suele ser la respuesta automática cuando la empresa alcan
 
 ## Cuándo lo que necesitas es un consultor
 
-Pero aquí es donde surge la desconexión. Cuando el problema no es la falta de manos sino la falta de claridad en el mensaje o la mala asignación de recursos, una agencia suele ser el camino más rápido para quemar presupuesto sin obtener respuestas reales. Es en este punto donde la figura de [un consultor de marketing freelance](/articulos/consultor-de-marketing-en-zaragoza/) cobra sentido estratégico.
+Pero aquí es donde surge la desconexión. Cuando el problema no es la falta de manos sino la falta de claridad en el mensaje o la mala asignación de recursos, una agencia suele ser el camino más rápido para quemar presupuesto sin obtener respuestas reales. Es en este punto donde la figura de [un consultor de marketing freelance](/articulos/que-hace-un-consultor-de-marketing/) cobra sentido estratégico.
 
 Un consultor no viene a gestionar tus redes sociales ni a entregarte reportes de métricas irrelevantes. Su valor reside en la auditoría de tu pensamiento estratégico. Si tu problema es que tus equipos de ventas y marketing no hablan el mismo idioma o que tu comunicación no logra trasladar el valor real de tu holding al mercado, un consultor es quien diseña la arquitectura de esa solución.
 

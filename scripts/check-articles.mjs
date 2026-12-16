@@ -21,6 +21,8 @@ const articlesTs = readFileSync(new URL('src/utils/articles.ts', ROOT), 'utf8');
 const CATEGORY_NAMES = [...articlesTs.matchAll(/^\s+nombre: '([^']+)'/gm)].map((m) => m[1]);
 const constsTs = readFileSync(new URL('src/consts.ts', ROOT), 'utf8');
 const SERVICE_SLUGS = [...constsTs.matchAll(/^\s+slug: '([^']+)'/gm)].map((m) => m[1]);
+// Las áreas del catálogo (/servicios/<area>/, src/data/areas.ts) también son destinos válidos de un enlace.
+const AREA_SLUGS = (() => { try { return [...readFileSync(new URL('../src/data/areas.ts', import.meta.url), 'utf8').matchAll(/^\s+slug: '([^']+)'/gm)].map((m) => m[1]); } catch { return []; } })();
 
 const allSlugs = readdirSync(ARTICLES_DIR)
   .filter((f) => f.endsWith('.md'))
@@ -138,7 +140,7 @@ for (const slug of targets) {
   }
   for (const href of links) {
     const svc = href.match(/^\/servicios\/([a-z0-9-]+)\/?/)?.[1];
-    if (svc && !SERVICE_SLUGS.includes(svc)) errors.push(`enlace a un servicio que no existe: ${href}`);
+    if (svc && !SERVICE_SLUGS.includes(svc) && !AREA_SLUGS.includes(svc)) errors.push(`enlace a un servicio que no existe: ${href}`);
     if (!href.endsWith('/') && !href.includes('#')) warnings.push(`enlace interno sin barra final: ${href}`);
   }
   const otherArticles = [...articleLinks].filter((s) => s !== slug).length;
