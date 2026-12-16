@@ -61,8 +61,8 @@ jobs:
             --allowedTools \
               Read Write Edit WebSearch WebFetch \
               "Bash(node *)" "Bash(npm run build*)" \
-              "Bash(git add*)" "Bash(git commit*)" "Bash(git log*)" \
-              "Bash(git pull*)" "Bash(git push*)" "Bash(cd *)" \
+              "Bash(git log*)" \
+              "Bash(cd *)" \
             --output-format text \
             --max-turns 100 \
             2>&1 | tee "$KNOWLEDGE_BASE_DIR/logs/rutina_${GITHUB_RUN_ID}.log"
@@ -80,17 +80,17 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "github-actions[bot]@users.noreply.github.com"
             git add .
-            git commit -m "chore: actualizar portfolio desde rutina quincenal"
+            git commit -m "Artículo de la semana (rutina de los lunes, calendario de la batalla de keywords)"
             git push
           fi
 
       - name: Commit y push de marca personal
         working-directory: marca-personal
         run: |
-          if [ -n "$(git status --porcelain seo-geo/knowledge-base seo-geo/perfil.md oficina/index.html .gitignore)" ]; then
+          if [ -n "$(git status --porcelain seo-geo/knowledge-base seo-geo/content-strategy seo-geo/gsc-data seo-geo/reporting seo-geo/perfil.md oficina/index.html .gitignore)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "github-actions[bot]@users.noreply.github.com"
-            git add seo-geo/knowledge-base seo-geo/perfil.md oficina/index.html .gitignore
+            git add seo-geo/knowledge-base seo-geo/content-strategy seo-geo/gsc-data seo-geo/reporting seo-geo/perfil.md oficina/index.html .gitignore
             git commit -m "chore: rutina semanal del puesto SEO y GEO (knowledge base, perfil y oficina)"
             git push
           fi
