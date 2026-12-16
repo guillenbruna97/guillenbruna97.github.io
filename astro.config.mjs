@@ -59,6 +59,9 @@ const pageRedirects = {
   // El artículo competía con /servicios/estrategia-y-marca/ («Consultoría de
   // marketing en Zaragoza») por la misma búsqueda local (2026-12-16).
   '/articulos/consultor-de-marketing-en-zaragoza/': '/servicios/estrategia-y-marca/',
+  // Repaso de los artículos de noviembre (2026-12-16): repetían otros artículos.
+  '/articulos/narrativa-corporativa-clientes-inversores-equipo/': '/articulos/comunicar-la-vision-de-una-empresa/',
+  '/articulos/preparar-pyme-para-aplicar-ia-al-marketing/': '/articulos/la-trampa-de-la-ia-en-la-estrategia-de-marketing/',
 };
 const allRedirects = { ...categoryRedirects, ...pageRedirects };
 
