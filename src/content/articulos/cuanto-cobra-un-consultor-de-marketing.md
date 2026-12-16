@@ -69,7 +69,7 @@ Antes de comparar cifras, compara lo que te prometen. Cinco preguntas ayudan a h
 4. ¿Qué pasa si a mitad de proyecto veo que no aporta?
 5. ¿Cobra comisiones por las herramientas, medios o agencias que recomienda?
 
-Si la respuesta a la primera es vaga, el precio da igual, porque no sabrás si ha valido la pena. Y si buscas a alguien en tu zona, en [consultoría de marketing en Zaragoza](/servicios/estrategia-y-marca/) tienes cómo trabajamos.
+Si la respuesta a la primera es vaga, el precio da igual, porque no sabrás si ha valido la pena. Si buscas a alguien cerca, en [consultoría de marketing en Zaragoza](/servicios/estrategia-y-marca/) contamos cómo trabajamos y qué incluye.
 
 ## Por dónde empezar
 
