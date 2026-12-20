@@ -69,7 +69,7 @@ Antes de comparar cifras, compara lo que te prometen. Cinco preguntas ayudan a h
 4. ¿Qué pasa si a mitad de proyecto veo que no aporta?
 5. ¿Cobra comisiones por las herramientas, medios o agencias que recomienda?
 
-Si la respuesta a la primera es vaga, el precio da igual, porque no sabrás si ha valido la pena. Y si estás buscando en tu zona, en [cómo elegir consultor de marketing en Zaragoza](/articulos/consultor-de-marketing-en-zaragoza/) tienes otras tres preguntas para distinguir al que ejecuta del que piensa contigo.
+Si la respuesta a la primera es vaga, el precio da igual, porque no sabrás si ha valido la pena. Si buscas a alguien cerca, en [consultoría de marketing en Zaragoza](/servicios/estrategia-y-marca/) contamos cómo trabajamos y qué incluye.
 
 ## Por dónde empezar
 
