@@ -81,7 +81,7 @@ export const UI = {
     saltar: 'Skip to content',
     prepro: 'Staging · test copy, not the official website',
     menu: { servicios: 'Services', casos: 'Case studies', quienes: 'About us', recursos: 'Resources', contacto: 'Contact', reco: 'What do you need?', abrir: 'Open menu', cerrar: 'Close menu', oscuro: 'Switch to dark mode', claro: 'Switch to light mode', idioma: 'Ver en español', idiomaCorto: 'ES', nombresRecursos: { '/articulos/': 'Articles (in Spanish)', '/recursos/minijuegos/': 'Mini-games (in Spanish)' } as Record<string, string> },
-    pie: { servicios: 'Services', casos: 'Case studies', recursos: 'Resources (in Spanish)', hablemos: "Let's talk", quienes: 'About us', contacto: 'Contact', llamada: 'Book a 15-minute call', diagTitulo: "What's behind your sales?", diagTexto: 'Take the 3-minute self-assessment (in Spanish) and get your first three steps.', diagBoton: 'Start the assessment', copy: 'Zaragoza (Spain)', privacidad: 'Privacy', cookies: 'Cookie preferences', inicio: 'GBT Consultoría, go to the home page' },
+    pie: { servicios: 'Services', casos: 'Track record', recursos: 'Resources (in Spanish)', hablemos: "Let's talk", quienes: 'About us', contacto: 'Contact', llamada: 'Book a 15-minute call', diagTitulo: "What's behind your sales?", diagTexto: 'Take the 3-minute self-assessment (in Spanish) and get your first three steps.', diagBoton: 'Start the assessment', copy: 'Zaragoza (Spain)', privacidad: 'Privacy', cookies: 'Cookie preferences', inicio: 'GBT Consultoría, go to the home page' },
     contacto: { llamada: 'Book a call', escribe: 'Write to us' },
     siguenos: { texto: 'Follow us', aria: 'Follow us on social media', en: 'GBT Consultoría on' },
     foto: 'Photo coming soon',
