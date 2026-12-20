@@ -9,7 +9,7 @@ type Textos = Pick<(typeof casos)[number],
 const EN: Record<string, Textos> = {
   'zebra-ventures': {
     role: 'Head of Marketing, Growth, Brand and Communication',
-    periodo: 'Since March 2026',
+    periodo: 'March to December 2026',
     sector: 'Technology and AI, B2B',
     reto: 'Clarifying the message of an AI company and launching its second business line from scratch',
     capacidades: 'Brand strategy, Go-to-market, Web, Events',
@@ -20,7 +20,7 @@ const EN: Record<string, Textos> = {
     cardDesc: 'ICP diagnosis, brand message rewrite, website redesign, content strategy, conversion funnel and the launch of a second business line from scratch. Includes the Spain Innovation Summit, the company’s own event with a sector study.',
     cardHighlight: 'Second business line launched from scratch, with its own ideal customer and funnel',
     detailTitle: 'Zebra AI: brand and go-to-market | GBT Consultoría',
-    detailDescription: 'Guillén Bruna’s current role at an AI company: brand strategy, messaging and go-to-market, a product launch and the company’s own event.',
+    detailDescription: 'Guillén Bruna’s role at an AI company: brand strategy, messaging and go-to-market, a product launch and the company’s own event.',
     detailTags: ['Brand strategy', 'Go-to-market'],
     detailHeading: 'Brand building and go-to-market strategy',
     skills: ['ICP diagnosis', 'Positioning', 'Brand message', 'Go-to-market', 'Content strategy', 'CRM and funnel', 'Web', 'Events'],
