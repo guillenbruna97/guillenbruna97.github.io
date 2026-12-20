@@ -25,7 +25,7 @@ La mayoría de los directivos eligen entre una agencia de marketing y un consult
 
 ## Cuándo una agencia es la opción correcta
 
-Contratar una agencia suele ser la respuesta automática cuando la empresa alcanza cierto tamaño. Existe la creencia de que el volumen de ejecución compensa la falta de visión estratégica. Si tu empresa se encuentra en una fase donde el modelo de negocio está validado y lo que buscas es escalar mediante un despliegue masivo de canales, una agencia con capacidad operativa es el vehículo adecuado. Ellos son expertos en implementar tácticas que ya han sido probadas.
+Contratar una agencia suele ser la respuesta automática cuando la empresa alcanza cierto tamaño. Existe la creencia de que el volumen de ejecución compensa la falta de visión estratégica. Si tu empresa se encuentra en una fase donde el modelo de negocio está validado y lo que buscas es escalar mediante un despliegue masivo de canales, una agencia con capacidad operativa es el vehículo adecuado. Ellos son expertos en implementar tácticas que ya han sido probadas, y con una web pasa igual: [elegir empresa de diseño web](/articulos/elegir-empresa-de-diseno-web/) pide las mismas preguntas sobre propiedad y estrategia.
 
 ## Cuándo lo que necesitas es un consultor
 
