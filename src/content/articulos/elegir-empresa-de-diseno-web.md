@@ -6,6 +6,8 @@ excerpt: "Antes de encargar tu web, asegura la propiedad técnica y estratégica
 description: "Al elegir empresa de diseño web, la propiedad del código y la estrategia importan más que la estética. Evita bloqueos y asegura tu activo digital hoy."
 date: 2026-12-20
 readingTime: "5 min de lectura"
+image: "/images/articulos/elegir-empresa-de-diseno-web.jpg"
+imageAlt: "Ilustración de una casita con una web dibujada en la fachada: un proveedor intenta abrir la puerta cerrada mientras el dueño sonríe con las llaves en la mano, sobre quedarse con la propiedad de la web al elegir empresa de diseño web"
 service: "posicionamiento"
 faqs:
   - question: "¿Qué debe incluir el contrato al elegir empresa de diseño web?"
