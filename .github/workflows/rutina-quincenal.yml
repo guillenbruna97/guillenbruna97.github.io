@@ -2,11 +2,22 @@ name: Rutina semanal portfolio
 
 on:
   schedule:
-    - cron: "0 9 * * 0"
+    # GitHub retrasa mucho esta hora (el 27/12/2026, casi 7 horas): se pide de
+    # madrugada para que el artículo esté antes del correo del domingo por la tarde.
+    - cron: "17 3 * * 0"
   workflow_dispatch:
+    inputs:
+      solo_prueba:
+        description: "Comprobar accesos (repos y Claude) sin escribir ni subir nada"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
+
+concurrency:
+  group: rutina-articulos
+  cancel-in-progress: false
 
 jobs:
   rutina-quincenal:
@@ -48,7 +59,18 @@ jobs:
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
 
+      - name: Prueba de accesos (no escribe nada)
+        if: ${{ inputs.solo_prueba }}
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          git -C portfolio push --dry-run origin HEAD:preproduccion
+          git -C marca-personal push --dry-run origin HEAD:main
+          claude -p "Responde solo con la palabra LISTO" --max-turns 1 | tee /tmp/prueba.txt
+          grep -q LISTO /tmp/prueba.txt
+
       - name: Ejecutar rutina quincenal
+        if: ${{ !inputs.solo_prueba }}
         working-directory: marca-personal/seo-geo
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
@@ -77,23 +99,44 @@ jobs:
           npm run build
 
       - name: Commit y push del portfolio a preproducción
+        if: ${{ !inputs.solo_prueba }}
         working-directory: portfolio
         run: |
           if [ -n "$(git status --porcelain)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "github-actions[bot]@users.noreply.github.com"
             git add .
-            git commit -m "Artículo de la semana en preproducción (rutina de los lunes, calendario de la batalla de keywords)"
+            git commit -m "Artículo de la semana en preproducción (rutina de los domingos, calendario de la batalla de keywords)"
             git push origin HEAD:preproduccion
           fi
 
+      # Otras automatizaciones suben a este repo a la vez: se integra lo nuevo y se
+      # reintenta. La oficina se genera al final para que nunca choque.
       - name: Commit y push de marca personal
+        if: ${{ !inputs.solo_prueba }}
         working-directory: marca-personal
+        env:
+          PORTFOLIO_DIR: ${{ github.workspace }}/portfolio
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
-          if [ -n "$(git status --porcelain seo-geo/knowledge-base seo-geo/content-strategy seo-geo/gsc-data seo-geo/reporting seo-geo/perfil.md oficina/index.html .gitignore)" ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "github-actions[bot]@users.noreply.github.com"
-            git add seo-geo/knowledge-base seo-geo/content-strategy seo-geo/gsc-data seo-geo/reporting seo-geo/perfil.md oficina/index.html .gitignore
-            git commit -m "chore: rutina semanal del puesto SEO y GEO (knowledge base, perfil y oficina)"
-            git push
+          git checkout -- oficina/index.html
+          git add seo-geo/knowledge-base seo-geo/content-strategy seo-geo/gsc-data seo-geo/reporting seo-geo/perfil.md .gitignore
+          if git diff --cached --quiet; then
+            echo "Nada que subir"
+            exit 0
           fi
+          git commit -m "chore: rutina semanal del puesto SEO y GEO (knowledge base y perfil)"
+          for intento in 1 2 3; do
+            git checkout -- .
+            git pull --rebase origin main
+            base=$(git rev-parse HEAD)
+            node oficina/build.mjs
+            git add oficina/index.html
+            git diff --cached --quiet || git commit -m "chore: oficina regenerada (rutina semanal)"
+            if git push origin HEAD:main; then exit 0; fi
+            echo "Otro cambio ha entrado a la vez; reintento $intento"
+            git reset --hard --quiet "$base"
+            sleep 10
+          done
+          echo "No se ha podido subir marca-personal tras 3 intentos"
+          exit 1
