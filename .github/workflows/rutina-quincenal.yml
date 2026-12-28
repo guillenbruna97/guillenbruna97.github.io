@@ -127,13 +127,15 @@ jobs:
           fi
           git commit -m "chore: rutina semanal del puesto SEO y GEO (knowledge base y perfil)"
           for intento in 1 2 3; do
-            git stash push --include-untracked --quiet || true
+            git checkout -- .
             git pull --rebase origin main
+            base=$(git rev-parse HEAD)
             node oficina/build.mjs
             git add oficina/index.html
             git diff --cached --quiet || git commit -m "chore: oficina regenerada (rutina semanal)"
             if git push origin HEAD:main; then exit 0; fi
             echo "Otro cambio ha entrado a la vez; reintento $intento"
+            git reset --hard --quiet "$base"
             sleep 10
           done
           echo "No se ha podido subir marca-personal tras 3 intentos"
