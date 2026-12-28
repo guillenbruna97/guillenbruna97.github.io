@@ -26,11 +26,9 @@ Haz una prueba. Busca tu servicio desde tu oficina y pídele a alguien que lo bu
 
 Google lo explica en [su ayuda sobre posicionamiento local](https://support.google.com/business/answer/7091?hl=es). Usa sobre todo tres criterios.
 
-| Criterio | Qué significa | Qué puedes hacer |
-|---|---|---|
-| Relevancia | Si tu ficha encaja con lo que se ha buscado | Elegir bien la categoría y detallar los servicios |
-| Distancia | Lo lejos que estás de quien busca | Casi nada, salvo tener bien la dirección o la zona de servicio |
-| Popularidad | Lo conocida que es tu empresa | Conseguir reseñas y que otras webs te enlacen |
+- **Relevancia.** Si tu ficha encaja con lo que se ha buscado. Aquí mandas tú, con la categoría y el detalle de tus servicios.
+- **Distancia.** Lo lejos que estás de quien busca. No puedes hacer casi nada, salvo tener bien puesta la dirección o la zona de servicio.
+- **Popularidad.** Lo conocida que es tu empresa. Cuentan las reseñas y que otras webs te enlacen.
 
 En la misma página, Google avisa de que no se puede pagar para mejorar el puesto. Los anuncios van aparte.
 
