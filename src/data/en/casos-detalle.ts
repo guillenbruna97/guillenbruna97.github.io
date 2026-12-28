@@ -3,7 +3,8 @@ import { DETALLES, type DetalleCaso } from '../casos-detalle';
 // Contenido de cada caso en inglés (2026-10-25). Imágenes, logos, vídeos y
 // números de las comparativas salen del caso español; aquí solo van textos.
 // Los casos los cuenta Guillén en primera persona, como en español.
-type Textos = Pick<DetalleCaso, 'empresa' | 'cifras' | 'reto' | 'fases' | 'resultado'> & {
+type Textos = Pick<DetalleCaso, 'empresa' | 'cifras' | 'reto' | 'fases' | 'resultado' | 'videoAlt' | 'videoPie' | 'faqs'> & {
+  antesDespues?: { antesAlt: string; despuesAlt: string; texto: string };
   comparativas?: string[];
   destacado?: { titulo: string; texto: string; imagenAlt?: string; galeria?: string[]; video?: string };
 };
@@ -33,19 +34,35 @@ const EN: Record<string, Textos> = {
     },
   },
   integra: {
-    empresa: 'A strategic management and business consultancy for SMEs, family businesses and mid-sized companies.',
+    empresa: 'A consultancy that supports family businesses in decisions such as succession, a sale or bringing in a partner.',
     cifras: [
-      { valor: '4-5', etiqueta: 'client companies served by the new line' },
-      { valor: '1', etiqueta: 'digital services line still in its catalogue' },
+      { valor: '4', etiqueta: 'service areas for a single customer, the family business' },
+      { valor: '6', etiqueta: 'questions to recommend where to start' },
+      { valor: '14', etiqueta: 'self-assessments, one per service' },
     ],
+    videoAlt: 'A tour of the Integra website. It shows the homepage, services, case studies, blog and the recommender, which ends up suggesting a succession plan.',
+    videoPie: 'From the homepage to the recommender, which asks six questions and suggests a service.',
     reto: [
-      'Integra wanted to add a line of digital communication services to its value proposition, beyond traditional management consulting. That was the purpose of my role: to develop it and get it running.',
+      'The previous website, also built by Guillén, opened with “Corporate and marketing consultancy”. Integra has gradually focused on family businesses, and that homepage no longer explained it.',
+      'People who look for Integra tend to own a company and have something on the table. An undecided succession, an investor who has called, a partner who wants out. They often don’t know which service they need, and the website had to help them work it out before asking for a first meeting.',
     ],
     fases: [
-      { titulo: 'Its own digital presence', texto: 'The first step was building Integra’s digital presence from scratch, starting with its corporate website, so the consultancy had digital credibility before offering it to its clients.' },
-      { titulo: 'Serving its clients', texto: 'From there I worked directly with <strong>4-5 of Integra’s client companies</strong> on digital strategy, communication planning, consulting and social media management. Each client had a different starting point, which required an individual diagnosis before any execution.' },
+      { titulo: 'A clear target customer', texto: 'We removed the marketing and design services and organised the rest into four areas. The homepage lists <strong>seven situations</strong> that lead an owner to ask for a first meeting, told in the first person, and each one links to the service that solves it.' },
+      { titulo: 'SEO, GEO and AEO on every page', texto: 'Each service has its own page and answers what an owner asks, for example when to start preparing the succession. It is written for people searching on Google (SEO), for AI assistants that cite sources (GEO) and for search engines that answer directly (AEO). We also rewrote articles the blog already had. It is the same work we do in <a href="/en/services/seo-geo/">SEO and GEO</a>.' },
+      { titulo: 'Contacts that arrive with context', texto: 'The recommender points visitors to a service and the self-assessments give them a score on the spot. Anyone who wants to talk leaves their details, and Integra receives them together with the answers. In the recommender, that includes the <strong>size of the company and the timeline</strong> they have in mind.' },
+      { titulo: 'Measurement', texto: 'Analytics records how many people start, finish and submit each questionnaire, provided they accept cookies. We will use that data to decide which questions and pages to change.' },
     ],
-    resultado: 'The digital services line was not a temporary project: today it is a permanent part of Integra’s value proposition, with communication plans, social media and public relations in its official catalogue. The most valuable part was working in pure consulting, where the client is a general management team making decisions with real impact and the consultant has to earn their trust before any recommendation is heard.',
+    antesDespues: {
+      antesAlt: 'Services page of Integra’s previous website, with seven corporate services shown as cards',
+      despuesAlt: 'Services page of Integra’s new website, organised by area with a description of each service',
+      texto: 'The services page. Before, you had to open each card to understand it. Now each area shows its services and what they are for.',
+    },
+    resultado: 'The website has been live since October 2026 and we are still working on it with Integra. Measurement started in December, so we are not giving contact figures yet.',
+    faqs: [
+      { question: 'How do you adapt a website to its target customer?', answer: 'You start from the situations in which that customer looks for help and organise the website around them. Integra’s has seven, from an investor who calls out of the blue to a partner who wants out, and each one leads to its service. Whatever that customer is not looking for is removed, as we did with marketing and design.' },
+      { question: 'What is a service recommender on a website?', answer: 'It is a short questionnaire that tells visitors which service to start with, based on their answers. Integra’s has six questions, including what worries them, the company’s turnover and when they want it solved. If they leave their details, the consultancy also receives the answers and can prepare the call better.' },
+      { question: 'Can you rebuild a website without losing its rankings?', answer: 'The risk drops a lot if page addresses are kept and any that change are redirected to their equivalent. On Integra’s website we kept the addresses Google already knew and set a permanent redirect on the ones that changed. We then checked in Search Console how Google was processing them.' },
+    ],
   },
   broco: {
     empresa: 'A sustainable urban fashion brand created from scratch by three friends in Zaragoza.',
@@ -143,6 +160,10 @@ export const getDetalleEn = (slug: string): DetalleCaso => {
     reto: t.reto,
     fases: t.fases,
     resultado: t.resultado,
+    videoAlt: t.videoAlt,
+    videoPie: t.videoPie,
+    faqs: t.faqs,
+    antesDespues: es.antesDespues && t.antesDespues && { ...es.antesDespues, ...t.antesDespues },
     comparativas: es.comparativas?.map((c, i) => ({ ...c, etiqueta: t.comparativas?.[i] ?? c.etiqueta, unidad: 'followers' })),
     destacado: es.destacado && {
       ...es.destacado,

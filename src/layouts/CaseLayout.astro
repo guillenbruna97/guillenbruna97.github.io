@@ -6,6 +6,8 @@
 // destacado y casos relacionados. Datos: data/casos.ts y data/casos-detalle.ts.
 import BaseLayout from './BaseLayout.astro';
 import ContactBlock from '../components/ContactBlock.astro';
+import CasoVideo from '../components/CasoVideo.astro';
+import FaqList from '../components/FaqList.astro';
 import { Image } from 'astro:assets';
 import { casos, casosForArea } from '../data/casos';
 import { getDetalle } from '../data/casos-detalle';
@@ -35,12 +37,12 @@ const T = en ? {
   inicio: 'Home', casos: 'Case studies', migas: 'Breadcrumbs', rol: 'Guillén Bruna’s job title:', sector: 'Sector', rolCorto: 'Job title', periodo: 'Dates',
   aplicados: 'Services applied', web: 'Website', reto: 'The challenge', resultados: 'Results', antes: 'At the start', despues: 'At the end',
   hecho: 'What we did', relacionado: 'Related service:', destacado: 'Featured work', youtube: 'Watch on YouTube', relacionados: 'Related cases',
-  contacto: 'Shall we talk<br>about your case?',
+  contacto: 'Shall we talk<br>about your case?', tipo: 'Type', punto: 'Where it stands', antesDespues: 'Before and after', antesPie: 'Before', despuesPie: 'Now', faqs: 'Frequently asked questions', pausar: 'Pause the video', reproducir: 'Play the video',
 } : {
   inicio: 'Inicio', casos: 'Casos reales', migas: 'Migas de pan', rol: 'Cargo de Guillén Bruna:', sector: 'Sector', rolCorto: 'Cargo', periodo: 'Fechas',
   aplicados: 'Servicios aplicados', web: 'Web', reto: 'El reto', resultados: 'Resultados', antes: 'Al empezar', despues: 'Al terminar',
   hecho: 'Qué hicimos', relacionado: 'Servicio relacionado:', destacado: 'Trabajo destacado', youtube: 'Ver en YouTube', relacionados: 'Casos relacionados',
-  contacto: '¿Hablamos<br>de tu caso?',
+  contacto: '¿Hablamos<br>de tu caso?', tipo: 'Tipo', punto: 'En qué punto está', antesDespues: 'Antes y después', antesPie: 'Antes', despuesPie: 'Ahora', faqs: 'Preguntas frecuentes', pausar: 'Pausar el vídeo', reproducir: 'Reproducir el vídeo',
 };
 
 // Relacionados: primero los que comparten área; si faltan, el resto. Máximo 3.
@@ -49,6 +51,17 @@ const relacionados = [...mismos, ...todos.filter((c) => c.slug !== slug && !mism
 
 const max = Math.max(1, ...(detalle.comparativas ?? []).map((c) => c.despues));
 const fmt = (n: number) => n.toLocaleString(en ? 'en-GB' : 'es-ES');
+
+const videoLd = caso.video && {
+  '@context': 'https://schema.org',
+  '@type': 'VideoObject',
+  name: caso.cardHeadline,
+  description: detalle.videoAlt,
+  thumbnailUrl: `https://gbtconsultoria.com/casos/${caso.video.base}.webp`,
+  contentUrl: `https://gbtconsultoria.com/casos/${caso.video.base}.mp4`,
+  uploadDate: '2026-12-28T12:00:00+01:00',
+  duration: 'PT1M7S',
+};
 
 const breadcrumbLd = {
   '@context': 'https://schema.org',
@@ -72,7 +85,7 @@ const breadcrumbLd = {
         <div>
           <p class="cs-sector">{caso.sector}</p>
           <h1>{caso.reto}</h1>
-          <p class="cs-rol">{T.rol} {caso.role} · {caso.periodo}</p>
+          <p class="cs-rol">{!caso.proyecto && T.rol} {caso.role} · {caso.periodo}</p>
         </div>
         {detalle.cifras.length > 0 ? (
           <dl class="cs-cifras">
@@ -87,6 +100,16 @@ const breadcrumbLd = {
     </div>
   </header>
 
+  {caso.video && detalle.videoAlt && (
+    <section class="cs-video">
+      <script type="application/ld+json" set:html={JSON.stringify(videoLd)} />
+      <div class="cs-video-in">
+        <CasoVideo base={caso.video.base} dominio={caso.video.dominio} descripcion={detalle.videoAlt} pausar={T.pausar} reproducir={T.reproducir} />
+        {detalle.videoPie && <p>{detalle.videoPie}</p>}
+      </div>
+    </section>
+  )}
+
   <section class="cs-in cs-ficha-grid">
     <aside class="cs-ficha">
       <div class="cs-ficha-logo">
@@ -96,7 +119,7 @@ const breadcrumbLd = {
         <p>{detalle.empresa}</p>
         <dl>
           <div><dt>{T.sector}</dt><dd>{caso.sector}</dd></div>
-          <div><dt>{T.rolCorto}</dt><dd>{caso.role}</dd></div>
+          <div><dt>{caso.proyecto ? T.tipo : T.rolCorto}</dt><dd>{caso.role}</dd></div>
           <div><dt>{T.periodo}</dt><dd>{caso.periodo}</dd></div>
           {areasCaso.length > 0 && (
             <div><dt>{T.aplicados}</dt><dd>{areasCaso.map((a, i) => <>{i > 0 && ', '}<a href={ir(`/servicios/${a!.slug}/`)}>{a!.name}</a></>)}</dd></div>
@@ -111,7 +134,7 @@ const breadcrumbLd = {
     </div>
   </section>
 
-  <section class="cs-in cs-bloque">
+  {!caso.proyecto && <section class="cs-in cs-bloque">
     <h2>{T.resultados}</h2>
     {detalle.comparativas && detalle.comparativas.length > 0 && (
       <div class="cs-graficas">
@@ -126,7 +149,7 @@ const breadcrumbLd = {
       </div>
     )}
     <p class="cs-resultado" set:html={detalle.resultado} />
-  </section>
+  </section>}
 
   <section class="cs-in cs-bloque">
     <h2>{T.hecho}</h2>
@@ -142,6 +165,37 @@ const breadcrumbLd = {
       <p class="cs-servicios">{T.relacionado} {servicios.map((s, i) => <>{i > 0 && ', '}<a href={ir(`/servicios/${s!.slug}/`)}>{s!.name}</a></>)}</p>
     )}
   </section>
+
+  {detalle.antesDespues && (
+    <section class="cs-in cs-bloque">
+      <h2>{T.antesDespues}</h2>
+      <p class="cs-resultado">{detalle.antesDespues.texto}</p>
+      <div class="cs-ad">
+        <figure>
+          <Image src={detalle.antesDespues.antes} alt={detalle.antesDespues.antesAlt} width={1100} widths={[500, 800, 1100]} sizes="(max-width: 900px) 92vw, 560px" format="webp" quality={70} loading="lazy" />
+          <figcaption>{T.antesPie}</figcaption>
+        </figure>
+        <figure>
+          <Image src={detalle.antesDespues.despues} alt={detalle.antesDespues.despuesAlt} width={1100} widths={[500, 800, 1100]} sizes="(max-width: 900px) 92vw, 560px" format="webp" quality={70} loading="lazy" />
+          <figcaption>{T.despuesPie}</figcaption>
+        </figure>
+      </div>
+    </section>
+  )}
+
+  {caso.proyecto && (
+    <section class="cs-in cs-bloque">
+      <h2>{T.punto}</h2>
+      <p class="cs-resultado" set:html={detalle.resultado} />
+    </section>
+  )}
+
+  {detalle.faqs && (
+    <section class="cs-in cs-bloque">
+      <h2>{T.faqs}</h2>
+      <FaqList faqs={detalle.faqs} />
+    </section>
+  )}
 
   {detalle.destacado && (
     <section class="cs-destacado">
@@ -219,6 +273,16 @@ const breadcrumbLd = {
   .cs-cifras--logo { display: grid; place-items: center; padding: 3rem 2rem; }
   .cs-cifras--logo img { max-width: 220px; width: 100%; }
   body.dark .cs-cifras--logo img, body.dark .cs-ficha-logo img, body.dark .cs-rel-logo img { filter: invert(1); }
+
+  .cs-video { background: radial-gradient(60% 60% at 50% 45%, #1766cf 0, #004aad 55%, #00357d 100%); padding: 4rem 4vw; }
+  .cs-video-in { max-width: 1040px; margin: 0 auto; }
+  .cs-video-in > p { color: rgba(255,255,255,0.9); font-size: 1rem; font-weight: 300; line-height: 1.6; margin: 1.6rem 0 0; }
+  .cs-ad { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem; margin-top: 1.6rem; }
+  .cs-ad figure { margin: 0; }
+  .cs-ad img { width: 100%; height: auto; display: block; border: 1px solid rgba(0,0,0,0.1); border-radius: 10px; }
+  body.dark .cs-ad img { border-color: rgba(255,255,255,0.12); }
+  .cs-ad figcaption { font-size: 0.85rem; color: rgba(0,0,0,0.6); margin-top: 0.7rem; }
+  body.dark .cs-ad figcaption { color: rgba(232,232,232,0.6); }
 
   .cs-ficha-grid { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.3fr); gap: 3rem 5rem; align-items: start; padding-top: 5rem; }
   .cs-ficha { border: 1px solid rgba(0,0,0,0.08); }
@@ -301,7 +365,8 @@ const breadcrumbLd = {
 
   @media (max-width: 900px) {
     .cs-cabecera-grid, .cs-ficha-grid, .cs-destacado-grid { grid-template-columns: 1fr; }
-    .cs-relacionados ul { grid-template-columns: 1fr; }
+    .cs-relacionados ul, .cs-ad { grid-template-columns: 1fr; }
+    .cs-video { padding: 2.6rem 4vw; }
     .cs-barra { grid-template-columns: 5.5rem minmax(0, 1fr) 4rem; }
   }
 </style>

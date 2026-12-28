@@ -1,6 +1,6 @@
 import brocoCaseImage from '../assets/casos/broco-producto.jpeg';
 import zebraCaseImage from '../assets/casos/zebra-sis.jpg';
-import integraCaseImage from '../assets/casos/integra.jpeg';
+import integraCaseImage from '../assets/casos/integra-web.png';
 import grupoReyCaseImage from '../assets/casos/grupo-rey.jpeg';
 import slmCaseImage from '../assets/sobre-mi/momento-slm.png';
 import tucoCaseImage from '../assets/casos/tuco-taller-castellon.jpg';
@@ -15,6 +15,8 @@ import tucoCaseImage from '../assets/casos/tuco-taller-castellon.jpg';
 // los servicios actuales. Desde el 2026-11-02 son etapas de la trayectoria de
 // Guillén (empleos y su marca propia), no casos de clientes de GBT: `role` es
 // el cargo literal y `periodo`, las fechas del puesto.
+// `proyecto`: encargo de un cliente de GBT Consultoría, no un empleo (Integra, desde el
+// 2026-12-28): en `role` va la relación y en `periodo`, cuándo se publicó.
 // `services` usa los slugs de SERVICES (consts.ts): enlaza el caso con su ficha de servicio y la ficha con el caso. Vacío a
 // propósito cuando el caso es trayectoria y no prueba de un servicio.
 // `areas` usa los slugs de AREAS (data/areas.ts) y enlaza el caso desde la
@@ -47,32 +49,31 @@ export const casos = [
   {
     slug: 'integra',
     company: 'Integra Consultoría Gerencial',
-    role: 'Especialista en marketing digital, al servicio de los clientes de la consultora',
-    periodo: 'Noviembre de 2021 a septiembre de 2022',
+    proyecto: true,
+    role: 'Proyecto de GBT Consultoría',
+    periodo: 'Web publicada en octubre de 2026',
     services: [] as string[],
-    areas: ['estrategia-y-marca', 'redes-sociales'],
-    sector: 'Consultoría, B2B',
-    reto: 'Convertir una consultoría gerencial en proveedora de servicios digitales para sus propios clientes',
-    capacidades: 'Estrategia digital, Redes sociales, Web',
-    ariaLabel: 'Ver caso de Integra Consultoría Gerencial',
+    areas: ['diseno-web', 'seo-geo', 'estrategia-y-marca'],
+    sector: 'Consultoría para la empresa familiar, B2B',
+    reto: 'Rehacer la web de una consultora para que cada empresario sepa por dónde empezar',
+    capacidades: 'Diseño y desarrollo web, SEO, GEO y AEO, Cliente objetivo, Captación',
+    ariaLabel: 'Ver el proyecto web de Integra Consultoría Gerencial',
     image: integraCaseImage as ImageMetadata | undefined,
-    imageAlt: 'Congreso y proyecto de comunicación de Integra Consultoría Gerencial con Guillén Bruna Tricas',
-    cardTags: ['Consultoría'],
-    cardHeadline: 'Acompañamiento estratégico a dirección',
-    cardDesc: 'Diagnóstico y acompañamiento a dirección en procesos de transformación organizativa y redefinición de modelo comercial.',
-    cardHighlight: 'Servicio para 4-5 empresas cliente, hoy integrado de forma permanente en su catálogo',
-    detailTitle: 'Integra — Consultoría Digital | GBT Consultoría',
-    detailDescription: 'Etapa de Guillén Bruna en una consultoría gerencial: puesta en marcha de su línea de servicios digitales, con estrategia, redes sociales y web para sus clientes.',
-    detailTags: ['Consultoría', 'Estrategia digital'],
-    detailHeading: 'Expansión digital',
-    skills: [
-      'Estrategia digital',
-      'Planificación de comunicación',
-      'Consultoría',
-      'Redes sociales',
-      'Desarrollo web',
-      'Ampliación de línea de servicios',
-    ],
+    imagePos: '0% 50%',
+    // En la tarjeta vertical del listado, la parte sin titular.
+    cardPos: '100% 50%',
+    imageAlt: 'Portada de la web de Integra con el titular «Consultoría para la empresa familiar»',
+    /** Recorrido en vídeo (public/casos/<base>.mp4), ver CasoVideo.astro. */
+    video: { base: 'integra-web', dominio: 'integracg.es' },
+    cardTags: ['Diseño web', 'SEO, GEO y AEO'],
+    cardHeadline: 'Web nueva para una consultora de empresa familiar',
+    cardDesc: 'Web nueva con la oferta ordenada en cuatro áreas, un recomendador de servicio, autodiagnósticos y páginas preparadas para SEO, GEO y AEO.',
+    cardHighlight: 'Cuatro áreas de servicio, un recomendador de seis preguntas y 14 autodiagnósticos',
+    detailTitle: 'Caso de diseño web para una consultora | GBT Consultoría',
+    detailDescription: 'Cómo rehicimos la web de Integra, consultora de empresa familiar, con recomendador, autodiagnósticos y SEO, GEO y AEO. Con vídeo del recorrido.',
+    detailTags: ['Diseño web', 'SEO, GEO y AEO'],
+    detailHeading: 'Web nueva para una consultora de empresa familiar',
+    skills: ['Cliente objetivo', 'Arquitectura web', 'Diseño UX/UI', 'Desarrollo web', 'SEO, GEO y AEO', 'Cualificación de contactos', 'Analítica'],
   },
   {
     slug: 'broco',
