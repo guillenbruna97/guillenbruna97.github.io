@@ -1,5 +1,7 @@
 import zebraSisImage from '../assets/casos/zebra-sis.jpg';
 import zebraWebImage from '../assets/casos/zebra-web.jpg';
+import integraAntes from '../assets/casos/integra-antes.png';
+import integraDespues from '../assets/casos/integra-despues.png';
 import brocoIg1 from '../assets/casos/broco-ig-1.jpg';
 import brocoIg2 from '../assets/casos/broco-ig-2.jpg';
 import brocoIg3 from '../assets/casos/broco-ig-3.jpg';
@@ -48,6 +50,12 @@ export interface DetalleCaso {
   resultado: string;
   comparativas?: Comparativa[];
   destacado?: Destacado;
+  /** Texto accesible y pie del recorrido en vídeo (`video` en casos.ts). */
+  videoAlt?: string;
+  videoPie?: string;
+  antesDespues?: { antes: ImageMetadata; despues: ImageMetadata; antesAlt: string; despuesAlt: string; texto: string };
+  /** Se pintan con FaqList, que añade el FAQPage. */
+  faqs?: { question: string; answer: string }[];
 }
 
 export const DETALLES: Record<string, DetalleCaso> = {
@@ -78,21 +86,39 @@ export const DETALLES: Record<string, DetalleCaso> = {
     },
   },
   integra: {
-    empresa: 'Consultora de dirección estratégica y gestión empresarial para pymes, empresas familiares y empresas medianas.',
+    empresa: 'Consultora que acompaña a empresas familiares en decisiones como el relevo, la venta o la entrada de un socio.',
     logo: '/logos/integra.png',
     web: 'https://www.integracg.es/',
     cifras: [
-      { valor: '4-5', etiqueta: 'empresas cliente atendidas con la nueva línea' },
-      { valor: '1', etiqueta: 'línea de servicios digitales que sigue en su catálogo' },
+      { valor: '4', etiqueta: 'áreas de servicio para un solo cliente, la empresa familiar' },
+      { valor: '6', etiqueta: 'preguntas para recomendar por dónde empezar' },
+      { valor: '14', etiqueta: 'autodiagnósticos, uno por servicio' },
     ],
+    videoAlt: 'Recorrido por la web de Integra. Se ven la portada, los servicios, las referencias, el blog y el recomendador, que acaba proponiendo un plan de sucesión.',
+    videoPie: 'De la portada al recomendador, que hace seis preguntas y propone un servicio.',
     reto: [
-      'Integra quería añadir a su propuesta de valor una línea de servicios de comunicación digital, más allá de la consultoría gerencial tradicional. Mi incorporación tenía ese objetivo: desarrollarla y ponerla en marcha.',
+      'La web anterior, que también hizo Guillén, abría con «Consultoría corporativa y de marketing». Integra se ha ido centrando en la empresa familiar y aquella portada ya no la explicaba.',
+      'Quien busca a Integra suele ser el dueño de una empresa con algo encima de la mesa. Un relevo sin decidir, un inversor que ha llamado, un socio que quiere salir. Muchas veces no sabe qué servicio necesita, y la web tenía que ayudarle a averiguarlo antes de pedir una primera reunión.',
     ],
     fases: [
-      { titulo: 'Presencia digital propia', texto: 'El primer paso fue construir la presencia digital de Integra desde cero, con su web corporativa como punto de partida, para que la consultora tuviera credibilidad digital antes de ofrecérsela a sus clientes.' },
-      { titulo: 'Servicio a sus clientes', texto: 'A partir de ahí trabajé directamente con <strong>4-5 empresas cliente</strong> de Integra, con estrategia digital, planificación de comunicación, consultoría y gestión de redes sociales. Cada cliente tenía un punto de partida distinto, lo que requería un diagnóstico individualizado antes de cualquier ejecución.' },
+      { titulo: 'Un cliente objetivo claro', texto: 'Retiramos los servicios de marketing y diseño y ordenamos el resto en cuatro áreas. La portada recoge <strong>siete situaciones</strong> que llevan a un empresario a pedir la primera reunión, contadas en primera persona, y cada una enlaza con el servicio que la resuelve.' },
+      { titulo: 'SEO, GEO y AEO en cada página', texto: 'Cada servicio tiene su página y responde a lo que pregunta un propietario, por ejemplo cuándo hay que empezar a preparar el relevo. Está escrita para quien busca en Google (SEO), para los asistentes de IA que citan fuentes (GEO) y para los buscadores que contestan directamente (AEO). También reescribimos artículos que el blog ya tenía. Es el mismo trabajo que hacemos en <a href="/servicios/seo-geo/">posicionamiento SEO y GEO</a>.' },
+      { titulo: 'Contactos que llegan con contexto', texto: 'El recomendador orienta al visitante hacia un servicio y los autodiagnósticos le dan una puntuación al momento. Quien quiere hablar deja sus datos, y a Integra le llegan con las respuestas. En el recomendador, eso incluye el <strong>tamaño de la empresa y el plazo</strong> que maneja.' },
+      { titulo: 'Medición', texto: 'La analítica registra cuántas personas empiezan, terminan y envían cada cuestionario, siempre que acepten las cookies. Con esos datos decidiremos qué preguntas y qué páginas cambiar.' },
     ],
-    resultado: 'La línea de servicios digitales no fue un proyecto temporal: hoy forma parte permanente de la propuesta de valor de Integra, con planes de comunicación, social media y relaciones públicas en su catálogo oficial. Lo más valioso fue trabajar en consultoría pura, donde el cliente es una dirección general que toma decisiones con impacto real y el consultor tiene que ganarse la confianza antes de que se escuche cualquier recomendación.',
+    antesDespues: {
+      antes: integraAntes,
+      despues: integraDespues,
+      antesAlt: 'Página de servicios de la web anterior de Integra, con siete servicios corporativos en tarjetas',
+      despuesAlt: 'Página de servicios de la web nueva de Integra, ordenada por áreas con la descripción de cada servicio',
+      texto: 'La página de servicios. Antes había que entrar en cada tarjeta para entenderla. Ahora cada área enseña sus servicios y para qué sirven.',
+    },
+    resultado: 'La web está publicada desde octubre de 2026 y seguimos trabajando en ella con Integra. La medición empezó en diciembre, así que todavía no damos cifras de contactos.',
+    faqs: [
+      { question: '¿Cómo se adapta una web al cliente objetivo?', answer: 'Se parte de las situaciones en las que ese cliente busca ayuda y se ordena la web alrededor de ellas. En la de Integra son siete, desde un inversor que llama de improviso hasta un socio que quiere salir, y cada una lleva a su servicio. Lo que ese cliente no viene a buscar se retira, como hicimos con marketing y diseño.' },
+      { question: '¿Qué es un recomendador de servicios en una web?', answer: 'Es un cuestionario corto que le dice al visitante por qué servicio empezar según lo que contesta. El de Integra tiene seis preguntas, entre ellas qué le preocupa, cuánto factura la empresa y para cuándo quiere resolverlo. Si la persona deja sus datos, la consultora recibe también las respuestas y prepara mejor la llamada.' },
+      { question: '¿Se puede rehacer una web sin perder el posicionamiento?', answer: 'El riesgo baja mucho si se conservan las direcciones de las páginas y las que cambian se redirigen a su equivalente. En la web de Integra mantuvimos las direcciones que ya conocía Google y pusimos una redirección permanente en las que cambiaron. Después revisamos en Search Console cómo las estaba procesando.' },
+    ],
   },
   broco: {
     logo: '/logos/broco.png',

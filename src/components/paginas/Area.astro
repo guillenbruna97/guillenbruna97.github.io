@@ -22,7 +22,8 @@ interface Props { area: Area; lang: Lang }
 const { area, lang } = Astro.props;
 const en = lang === 'en';
 const ir = (ruta: string) => enlace(lang, ruta);
-const casosArea = (en ? casosForAreaEn : casosForArea)(area.slug);
+// Primero los proyectos de clientes, después la trayectoria.
+const casosArea = [...(en ? casosForAreaEn : casosForArea)(area.slug)].sort((a, b) => Number(!!b.proyecto) - Number(!!a.proyecto));
 const otras = (en ? AREAS_EN : AREAS).filter((a) => a.slug !== area.slug);
 const T = en ? {
   llamada: 'Book a 15-minute call', verCasos: 'See cases', queHacemos: 'What we do', verServicio: 'See the service',
@@ -143,7 +144,7 @@ const breadcrumbLd = {
 
   {casosArea.length > 0 && (
     <div id="casos">
-      <CasosTabs casos={casosArea} titulo={casosArea.length > 1 ? T.casos : T.unCaso} />
+      <CasosTabs conVideo={area.slug === 'diseno-web'} casos={casosArea} titulo={casosArea.length > 1 ? T.casos : T.unCaso} />
     </div>
   )}
 
