@@ -38,7 +38,7 @@ No busques alguien que haga webs bonitas. Busca alguien que entienda cómo se al
 
 Muchas empresas lanzan webs nuevas y ven cómo su tráfico orgánico cae en picado al día siguiente. Esto sucede porque el diseño se hizo de espaldas a la estructura de contenidos. Si necesitas una web técnica, es vital que el equipo entienda que el SEO básico no es algo que se añade al final, sino que es parte de la arquitectura.
 
-Del mismo modo, la medición debe estar configurada desde el primer día. Si no puedes medir qué secciones generan interés real en tus clientes potenciales, no puedes optimizar nada. Antes de firmar, pregunta qué herramientas de analítica implementarán y cómo van a estructurar la jerarquía de información para facilitar tu posicionamiento. Es algo que tratamos en profundidad en nuestro [diseño web en Zaragoza](/servicios/diseno-web/) cuando abordamos proyectos B2B, y conviene separarlo de la [pura ejecución sin estrategia](/articulos/estrategia-de-marketing-o-solo-mas-ejecucion/).
+Del mismo modo, la medición debe estar configurada desde el primer día. Si no puedes medir qué secciones generan interés real en tus clientes potenciales, no puedes optimizar nada. Antes de firmar, pregunta qué herramientas de analítica implementarán y cómo van a estructurar la jerarquía de información para [facilitar tu posicionamiento](/articulos/seo-local-google-maps/). Es algo que tratamos en profundidad en nuestro [diseño web en Zaragoza](/servicios/diseno-web/) cuando abordamos proyectos B2B, y conviene separarlo de la [pura ejecución sin estrategia](/articulos/estrategia-de-marketing-o-solo-mas-ejecucion/).
 
 ## Cómo salir del proveedor antes de empezar
 
