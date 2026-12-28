@@ -6,6 +6,8 @@ excerpt: "Qué mira Google para ordenar el mapa, qué parte depende de ti y cóm
 description: "SEO local para empresas. Qué mira Google para enseñarte en Maps, cómo preparar tu ficha, tus reseñas y tu web, y cómo medir si de verdad te llaman más."
 date: 2026-12-28
 readingTime: "6 min de lectura"
+image: "/images/articulos/seo-local-google-maps.jpg"
+imageAlt: "Ilustración de un barrio visto desde arriba con un marcador de mapa naranja sobre una tienda, su dueña saludando en la puerta y un cliente que llega mirando el móvil, sobre SEO local y cómo salir en Google Maps"
 service: "posicionamiento"
 faqs:
   - question: "¿Qué es el SEO local?"
