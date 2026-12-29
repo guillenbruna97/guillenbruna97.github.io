@@ -33,7 +33,7 @@ const EN: Record<string, Textos> = {
       imagenAlt: 'The Zebra AI Transformation Company team at the Spain Innovation Summit',
     },
   },
-  integra: {
+  'web-integra': {
     empresa: 'A consultancy that supports family businesses in decisions such as succession, a sale or bringing in a partner.',
     cifras: [
       { valor: '4', etiqueta: 'service areas for a single customer, the family business' },
@@ -63,6 +63,90 @@ const EN: Record<string, Textos> = {
       { question: 'What is a service recommender on a website?', answer: 'It is a short questionnaire that tells visitors which service to start with, based on their answers. Integra’s has six questions, including what worries them, the company’s turnover and when they want it solved. If they leave their details, the consultancy also receives the answers and can prepare the call better.' },
       { question: 'Can you rebuild a website without losing its rankings?', answer: 'The risk drops a lot if page addresses are kept and any that change are redirected to their equivalent. On Integra’s website we kept the addresses Google already knew and set a permanent redirect on the ones that changed. We then checked in Search Console how Google was processing them.' },
     ],
+  },
+  trescatorce: {
+    empresa: 'A jewellery brand where each person builds their own necklace from chain halves and charms.',
+    cifras: [
+      { valor: '3', etiqueta: 'promotion calendars, for December, January and April' },
+      { valor: '9 to 4', etiqueta: 'items in the shop menu, in our proposal' },
+    ],
+    reto: [
+      'Trescatorce sells necklaces that each person puts together. You choose the halves, add a charm and it’s yours. That is easier to understand in a video than on a product page.',
+      'We started in December, with Christmas on top of us and the sales right after. We had to decide which pieces deserved budget and which would stay as ordinary posts.',
+    ],
+    fases: [
+      { titulo: 'A plan before opening campaigns', texto: 'The proposal kept ad spend separate from management. On Meta Ads we planned two types of campaign. <strong>Engagement</strong> campaigns run every month so more people get to know the brand, and <strong>lead</strong> campaigns are saved for dates such as the sales, Black Friday or Valentine’s Day.' },
+      { titulo: 'A few videos, well chosen', texto: 'The budget went mostly to reels, where the product looks best. In January, almost two thirds went to the sales reel and the rest to one about a necklace, spread by day. In April we chose two videos and considered moving part of the budget to the campaign before a pop-up.' },
+      { titulo: 'The shop the ad leads to', texto: 'We also reviewed the website. The menu had nine separate categories and we proposed grouping them into four, with customisation in its own section, and adding a page about who is behind the brand. We do the same when we run a company’s <a href="/en/services/online-advertising/">online advertising</a>.' },
+    ],
+    resultado: 'The brand had its promotion calendar for Christmas, the sales and spring, with the budget split by piece and by day. We are not publishing sales or campaign performance figures here.',
+    faqs: [
+      { question: 'What should you promote on Meta Ads with a tight budget?', answer: 'A few pieces, the ones that show the product best. With Trescatorce we settled on two reels in January and another two in April. Spreading the same money over ten posts leaves too little for any of them to reach anyone.' },
+      { question: 'When should you use engagement campaigns and when sales campaigns?', answer: 'Engagement campaigns work all year to make a brand known. Campaigns for leads or sales work better when people have a reason to decide, such as the sales or a Christmas present.' },
+      { question: 'Should you review the online shop before investing in ads?', answer: 'Yes, because the ad only takes people as far as the shop. If the menu confuses them or they don’t know who they are buying from, you pay for the visit and lose the sale. For Trescatorce we proposed tidying the menu and introducing the brand.' },
+    ],
+  },
+  'marengo-moda': {
+    empresa: 'A boutique in central Zaragoza that has dressed brides, their mothers and guests for more than 20 years.',
+    cifras: [
+      { valor: '8', etiqueta: 'months of content, from January to August 2025' },
+      { valor: '2', etiqueta: 'posts a week in the plan, one of them a video' },
+      { valor: '1', etiqueta: 'shoot a month planned in the shop' },
+    ],
+    reto: [
+      'Marengo’s Instagram followers were mostly women aged 35 to 65. We also wanted to reach women in their twenties and thirties, who are starting to have weddings in the diary.',
+      'The account posted a still photo every two or three days. You saw the dress and very little of the shop, the alterations or the people who serve you.',
+    ],
+    fases: [
+      { titulo: 'What to talk about', texto: 'The strategy set <strong>four topics</strong>, which were tips on dressing for a wedding, trends, fashion chats and the shop’s own brides. Stories were kept for daily life in the shop and its customers.' },
+      { titulo: 'The customer’s questions', texto: 'Many posts answered a question from someone going to a wedding. Whether you can wear flat shoes to a wedding, what the mother of a first communion child wears or how to keep warm at a winter wedding.' },
+      { titulo: 'Filming in the shop', texto: 'We filmed right there. The plan allowed for one two-hour session a month, and each piece was prepared with its copy and its publication date.' },
+      { titulo: 'A calendar tied to the season', texto: 'January was for the mothers of the couple and customised shoes. Spring was for bags, christenings and first communions. June and July, for summer brides and guests. It is how we work in <a href="/en/services/social-media/">social media and content</a>.' },
+    ],
+    resultado: 'We prepared Marengo’s content from January to August 2025, with at least two shoots in the shop between April and July. We are not publishing account figures here.',
+    faqs: [
+      { question: 'What can a bridal shop post on Instagram?', answer: 'What customers ask before buying. For Marengo the topics included styles for the mother of the couple, customised shoes, accessories and what to wear at each time of year. The shop and its staff also give people reasons to book an appointment.' },
+      { question: 'How often should a fashion shop post each week?', answer: 'As often as it can keep up with good quality. For Marengo we planned two posts a week, with at least one reel, plus stories.' },
+      { question: 'Do you need a studio to film content for a shop?', answer: 'No. At Marengo we filmed in the shop itself, in sessions planned for two hours. That way customers recognise the place they will visit.' },
+    ],
+  },
+  'redes-sector-agrario': {
+    empresa: 'A supplier for farming and livestock and two plant nurseries. We describe the work without giving their names.',
+    cifras: [
+      { valor: 'More than 35', etiqueta: 'weeks of content prepared from May 2022' },
+      { valor: '4', etiqueta: 'channels, Instagram, Facebook, LinkedIn and the website' },
+    ],
+    reto: [
+      'The people who follow these companies know farming. A farmer soon notices when a text was written by someone who has never set foot on a farm, and we came from marketing.',
+      'Their technicians had the knowledge. We had to draw it out every week, turn it into a post and keep its meaning along the way.',
+    ],
+    fases: [
+      { titulo: 'One person in charge of each topic', texto: 'At the supplier, each area had someone who sent us the information and photos. One covered animal health, another seeds and another farm fencing. We wrote it so that it was easy to follow and kept the technical detail.' },
+      { titulo: 'The farming season sets the calendar', texto: 'The nursery posted whatever was in season. <strong>Almond and flat peach trees in June, apricot in July, grafting and bookings in August</strong>. Autumn brought rootstocks, trade fairs and the harvest.' },
+      { titulo: 'A text for each channel', texto: 'The same news was written one way for Instagram and Facebook and another for LinkedIn, where suppliers and professionals are. Some topics also went on the website.' },
+      { titulo: 'LinkedIn and email', texto: 'The work included two sessions on LinkedIn for the company’s team and a campaign email about almond trees.' },
+    ],
+    resultado: 'The companies had their own content week by week, written from what their technicians told us. We are not giving their names or account figures.',
+    faqs: [
+      { question: 'What can an agricultural company post on social media?', answer: 'What is happening in the field that week. Which variety is ready, which pest to watch, how a trial went or which fair it will attend. Customers already have these topics in mind and the company knows them first hand.' },
+      { question: 'Who writes an agricultural company’s technical content?', answer: 'It is best to share it. The technician provides the facts and photos, and whoever runs social media writes it and adapts it to each channel. In this case each topic had someone in charge inside the company.' },
+      { question: 'Is LinkedIn useful for an agricultural company?', answer: 'It is useful for reaching suppliers, distributors and technicians. That is why we wrote a separate text for LinkedIn and gave the team two sessions so they could use it with their own contacts.' },
+    ],
+  },
+  integra: {
+    empresa: 'A strategic management and business consultancy for SMEs, family businesses and mid-sized companies.',
+    cifras: [
+      { valor: '4-5', etiqueta: 'client companies served by the new line' },
+      { valor: '1', etiqueta: 'digital services line built from scratch' },
+    ],
+    reto: [
+      'Integra wanted to add a line of digital communication services to its value proposition, beyond traditional management consulting. They asked me to develop it and get it running.',
+    ],
+    fases: [
+      { titulo: 'Its own digital presence', texto: 'The first step was building Integra’s digital presence from scratch, starting with its corporate website, so the consultancy had digital credibility before offering it to its clients.' },
+      { titulo: 'Serving its clients', texto: 'From there I worked directly with <strong>4-5 of Integra’s client companies</strong> on digital strategy, communication planning, consulting and social media management. Each client had a different starting point, which required an individual diagnosis before any execution.' },
+    ],
+    resultado: 'The digital services line joined Integra’s catalogue, with communication plans, social media and public relations. In 2026 the consultancy removed those services from its catalogue when it renewed <a href="/en/case-studies/web-integra/">its website</a>. The most valuable part was working in pure consulting, where the client is a general management team making decisions with real impact and the consultant has to earn their trust before any recommendation is heard.',
   },
   broco: {
     empresa: 'A sustainable urban fashion brand created from scratch by three friends in Zaragoza.',

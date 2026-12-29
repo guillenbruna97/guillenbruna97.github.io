@@ -37,12 +37,12 @@ const T = en ? {
   inicio: 'Home', casos: 'Case studies', migas: 'Breadcrumbs', rol: 'Guillén Bruna’s job title:', sector: 'Sector', rolCorto: 'Job title', periodo: 'Dates',
   aplicados: 'Services applied', web: 'Website', reto: 'The challenge', resultados: 'Results', antes: 'At the start', despues: 'At the end',
   hecho: 'What we did', relacionado: 'Related service:', destacado: 'Featured work', youtube: 'Watch on YouTube', relacionados: 'Related cases',
-  contacto: 'Shall we talk<br>about your case?', tipo: 'Type', punto: 'Where it stands', antesDespues: 'Before and after', antesPie: 'Before', despuesPie: 'Now', faqs: 'Frequently asked questions', pausar: 'Pause the video', reproducir: 'Play the video',
+  contacto: 'Shall we talk<br>about your case?', tipo: 'Type', punto: 'Where it stands', quedo: 'How it ended up', antesDespues: 'Before and after', antesPie: 'Before', despuesPie: 'Now', faqs: 'Frequently asked questions', pausar: 'Pause the video', reproducir: 'Play the video',
 } : {
   inicio: 'Inicio', casos: 'Casos reales', migas: 'Migas de pan', rol: 'Cargo de Guillén Bruna:', sector: 'Sector', rolCorto: 'Cargo', periodo: 'Fechas',
   aplicados: 'Servicios aplicados', web: 'Web', reto: 'El reto', resultados: 'Resultados', antes: 'Al empezar', despues: 'Al terminar',
   hecho: 'Qué hicimos', relacionado: 'Servicio relacionado:', destacado: 'Trabajo destacado', youtube: 'Ver en YouTube', relacionados: 'Casos relacionados',
-  contacto: '¿Hablamos<br>de tu caso?', tipo: 'Tipo', punto: 'En qué punto está', antesDespues: 'Antes y después', antesPie: 'Antes', despuesPie: 'Ahora', faqs: 'Preguntas frecuentes', pausar: 'Pausar el vídeo', reproducir: 'Reproducir el vídeo',
+  contacto: '¿Hablamos<br>de tu caso?', tipo: 'Tipo', punto: 'En qué punto está', quedo: 'Cómo quedó', antesDespues: 'Antes y después', antesPie: 'Antes', despuesPie: 'Ahora', faqs: 'Preguntas frecuentes', pausar: 'Pausar el vídeo', reproducir: 'Reproducir el vídeo',
 };
 
 // Relacionados: primero los que comparten área; si faltan, el resto. Máximo 3.
@@ -85,7 +85,7 @@ const breadcrumbLd = {
         <div>
           <p class="cs-sector">{caso.sector}</p>
           <h1>{caso.reto}</h1>
-          <p class="cs-rol">{!caso.proyecto && T.rol} {caso.role} · {caso.periodo}</p>
+          <p class="cs-rol">{!caso.proyecto && !caso.externo && T.rol} {caso.role} · {caso.periodo}</p>
         </div>
         {detalle.cifras.length > 0 ? (
           <dl class="cs-cifras">
@@ -119,7 +119,7 @@ const breadcrumbLd = {
         <p>{detalle.empresa}</p>
         <dl>
           <div><dt>{T.sector}</dt><dd>{caso.sector}</dd></div>
-          <div><dt>{caso.proyecto ? T.tipo : T.rolCorto}</dt><dd>{caso.role}</dd></div>
+          <div><dt>{caso.proyecto || caso.externo ? T.tipo : T.rolCorto}</dt><dd>{caso.role}</dd></div>
           <div><dt>{T.periodo}</dt><dd>{caso.periodo}</dd></div>
           {areasCaso.length > 0 && (
             <div><dt>{T.aplicados}</dt><dd>{areasCaso.map((a, i) => <>{i > 0 && ', '}<a href={ir(`/servicios/${a!.slug}/`)}>{a!.name}</a></>)}</dd></div>
@@ -185,7 +185,7 @@ const breadcrumbLd = {
 
   {caso.proyecto && (
     <section class="cs-in cs-bloque">
-      <h2>{T.punto}</h2>
+      <h2>{caso.cerrado ? T.quedo : T.punto}</h2>
       <p class="cs-resultado" set:html={detalle.resultado} />
     </section>
   )}
