@@ -91,22 +91,24 @@ const EN: Record<string, Textos> = {
   'redes-tienda-novias': {
     empresa: 'A boutique in Zaragoza that dresses brides, their mothers and guests. We describe the work without giving its name.',
     cifras: [
+      { valor: '+10,000', etiqueta: 'Instagram followers, from about 4,000' },
       { valor: '8', etiqueta: 'months of content, from January to August 2025' },
       { valor: '2', etiqueta: 'posts a week in the plan, one of them a video' },
-      { valor: '1', etiqueta: 'shoot a month planned in the shop' },
     ],
     reto: [
-      'The boutique’s Instagram followers were mostly women aged 35 to 65. We also wanted to reach women in their twenties and thirties, who are starting to have weddings in the diary.',
-      'The account posted a still photo every two or three days. You saw the dress and very little of the shop, the alterations or the people who serve you.',
+      'The boutique wanted a more polished profile with more reach. It had about 4,000 followers, mostly women aged 35 to 65, and we also wanted to reach younger women, who are starting to have weddings in the diary.',
+      'The account posted a still photo every two or three days. You saw the dress and very little of the people who serve you. Getting in front of the camera was the hardest thing for them.',
     ],
     fases: [
       { titulo: 'What to talk about', texto: 'The strategy set <strong>four topics</strong>, which were tips on dressing for a wedding, trends, fashion chats and the shop’s own brides. Stories were kept for daily life in the shop and its customers.' },
-      { titulo: 'The customer’s questions', texto: 'Many posts answered a question from someone going to a wedding. Whether you can wear flat shoes to a wedding, what the mother of a first communion child wears or how to keep warm at a winter wedding.' },
-      { titulo: 'Filming in the shop', texto: 'We filmed right there. The plan allowed for one two-hour session a month, and each piece was prepared with its copy and its publication date.' },
+      { titulo: 'Ideas for each type of wedding', texto: 'We gave ideas for dresses for <strong>day or evening weddings, in the country or in the city</strong>. We also answered specific questions, such as whether you can wear flat shoes or how to keep warm at a winter wedding.' },
+      { titulo: 'The staff on camera', texto: 'We brought the ideas and filmed in the shop itself. The plan allowed for one two-hour session a month. What people liked most was how approachable the staff were in the videos.' },
       { titulo: 'A calendar tied to the season', texto: 'January was for the mothers of the couple and customised shoes. Spring was for bags, christenings and first communions. June and July, for summer brides and guests. It is how we work in <a href="/en/services/social-media/">social media and content</a>.' },
     ],
-    resultado: 'We prepared the boutique’s content from January to August 2025, with at least two shoots in the shop between April and July. We are not publishing account figures here.',
+    resultado: 'The account went from about 4,000 followers to more than 10,000. The jump came with several viral videos offering inspiration, with guest dresses for this kind of event. Customers came to the shop from Instagram, above all when we shared ideas for different types of wedding.',
     faqs: [
+      { question: 'How can a fashion shop get more Instagram followers?', answer: 'With videos that give ideas for a specific occasion. In this boutique, the move from about 4,000 to more than 10,000 followers came with inspiration videos for wedding guests. People also really liked seeing the staff in them.' },
+      { question: 'Does Instagram bring customers to a physical shop?', answer: 'In this case it did. Some customers came in saying they had found the shop on Instagram, and it happened more when we posted ideas for day, evening, country or city weddings.' },
       { question: 'What can a bridal shop post on Instagram?', answer: 'What customers ask before buying. In this case the topics included styles for the mother of the couple, customised shoes, accessories and what to wear at each time of year. The shop and its staff also give people reasons to book an appointment.' },
       { question: 'How often should a fashion shop post each week?', answer: 'As often as it can keep up with good quality. For this boutique we planned two posts a week, with at least one reel, plus stories.' },
       { question: 'Do you need a studio to film content for a shop?', answer: 'No. With this boutique we filmed in the shop itself, in sessions planned for two hours. That way customers recognise the place they will visit.' },
