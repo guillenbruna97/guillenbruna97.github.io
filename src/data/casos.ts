@@ -2,9 +2,9 @@ import brocoCaseImage from '../assets/casos/broco-producto.jpeg';
 import zebraCaseImage from '../assets/casos/zebra-sis.jpg';
 import integraCaseImage from '../assets/casos/integra.jpeg';
 import integraWebCaseImage from '../assets/casos/integra-web.png';
-import joyeriaCaseImage from '../assets/casos/joyeria-calendario.png';
-import noviasCaseImage from '../assets/casos/novias-calendario.png';
-import agrarioCaseImage from '../assets/casos/agrario-calendario.png';
+import joyeriaCaseImage from '../assets/casos/meta-ads-ecommerce-joyeria.jpg';
+import noviasCaseImage from '../assets/casos/instagram-tienda-novias.jpg';
+import agrarioCaseImage from '../assets/casos/marketing-agricola-vivero.jpg';
 import grupoReyCaseImage from '../assets/casos/grupo-rey.jpeg';
 import slmCaseImage from '../assets/sobre-mi/momento-slm.png';
 import tucoCaseImage from '../assets/casos/tuco-taller-castellon.jpg';
@@ -22,6 +22,7 @@ import tucoCaseImage from '../assets/casos/tuco-taller-castellon.jpg';
 // `proyecto`: encargo de un cliente, no un empleo (desde el 2026-12-28): en `role` va la
 // relación y en `periodo`, las fechas. `cerrado`: el encargo terminó («Cómo quedó»).
 // `externo`: colaboración sin ser empleado, contada como etapa (Integra, 2021-2022).
+// `portada`: la foto del caso abre su página y sale al compartirla; es ilustrativa y así lo dice el pie.
 // El primer slug de `areas` es el servicio principal: agrupa el listado de /trabajo/.
 // `services` usa los slugs de SERVICES (consts.ts): enlaza el caso con su ficha de servicio y la ficha con el caso. Vacío a
 // propósito cuando el caso es trayectoria y no prueba de un servicio.
@@ -95,9 +96,9 @@ export const casos = [
     capacidades: 'Meta Ads, Segmentación, Plan de medios, Calendario de promoción, Revisión de la tienda',
     ariaLabel: 'Ver el caso de Meta Ads de una tienda de joyería',
     image: joyeriaCaseImage as ImageMetadata | undefined,
-    imagePos: '0% 50%',
-    cardPos: '0% 50%',
-    imageAlt: 'Calendario de promoción de una tienda de joyería, con tres reels y una historia en Navidad, dos reels en las rebajas de enero y otros dos en abril',
+    imagePos: '50% 50%',
+    portada: true,
+    imageAlt: 'Manos montando un collar de charms, con media cadena dorada y media de cuentas, mientras un móvil graba el vídeo',
     cardTags: ['Meta Ads', 'eCommerce'],
     cardHeadline: 'Meta Ads para una tienda online de joyería',
     cardDesc: 'Segmentación, plan de medios y calendario de promoción en Instagram para una marca de joyería personalizable, con revisión de la tienda online.',
@@ -122,9 +123,9 @@ export const casos = [
     capacidades: 'Estrategia de Instagram, Calendario, Rodajes en tienda, Textos',
     ariaLabel: 'Ver el caso de redes sociales de una boutique de novias',
     image: noviasCaseImage as ImageMetadata | undefined,
-    imagePos: '0% 50%',
-    cardPos: '0% 50%',
-    imageAlt: 'Temas de contenido de una boutique de novias, con madrinas en invierno, comuniones y bautizos en primavera y novias e invitadas en verano',
+    imagePos: '56% 60%',
+    portada: true,
+    imageAlt: 'Dependienta de una boutique colocando la manga de un vestido de invitada azul, junto a una cámara de vídeo profesional',
     cardTags: ['Redes sociales', 'Comercio local'],
     cardHeadline: 'Instagram para una boutique de novias e invitadas',
     cardDesc: 'Estrategia de Instagram, calendario mensual, rodajes en la tienda y textos para una boutique de Zaragoza que viste a novias, madrinas e invitadas.',
@@ -149,9 +150,9 @@ export const casos = [
     capacidades: 'Calendario editorial, Instagram y Facebook, LinkedIn, Contenido para la web',
     ariaLabel: 'Ver el caso de redes sociales en el sector agrario',
     image: agrarioCaseImage as ImageMetadata | undefined,
-    imagePos: '0% 50%',
-    cardPos: '0% 50%',
-    imageAlt: 'Calendario de contenido de un vivero y una empresa agraria, con almendro en junio, albaricoque en julio, injertos en agosto, portainjertos en septiembre, ferias en octubre y cosecha en noviembre',
+    imagePos: '50% 50%',
+    portada: true,
+    imageAlt: 'Técnico de un vivero revisando el injerto de un almendro joven entre hileras de plantones',
     cardTags: ['Redes sociales', 'Sector agrario'],
     cardHeadline: 'Redes sociales para empresas del sector agrario',
     cardDesc: 'Contenido semanal para una empresa de suministros agrarios y dos viveros, con la información de sus técnicos y un texto distinto para cada canal.',
