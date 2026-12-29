@@ -120,41 +120,37 @@ export const DETALLES: Record<string, DetalleCaso> = {
       { question: '¿Se puede rehacer una web sin perder el posicionamiento?', answer: 'El riesgo baja mucho si se conservan las direcciones de las páginas y las que cambian se redirigen a su equivalente. En la web de Integra mantuvimos las direcciones que ya conocía Google y pusimos una redirección permanente en las que cambiaron. Después revisamos en Search Console cómo las estaba procesando.' },
     ],
   },
-  trescatorce: {
-    empresa: 'Marca de joyería en la que cada persona monta su collar con mitades y charms.',
-    logo: '/logos/trescatorce.png',
-    web: 'https://www.trescatorce.shop/',
+  'meta-ads-tienda-joyeria': {
+    empresa: 'Marca de joyería personalizable que vende por internet. Contamos el trabajo sin dar su nombre.',
     cifras: [
       { valor: '3', etiqueta: 'calendarios de promoción, para diciembre, enero y abril' },
       { valor: 'De 9 a 4', etiqueta: 'entradas en el menú de la tienda, según nuestra propuesta' },
     ],
     reto: [
-      'Trescatorce vende collares que se montan a gusto de cada persona. Eliges las mitades, añades un charm y sale el tuyo. Eso se entiende mejor en un vídeo que en una ficha de producto.',
+      'Esta marca vende collares que cada persona monta a su gusto, pieza a pieza. Eso se entiende mejor en un vídeo que en una ficha de producto.',
       'Empezamos en diciembre, con la Navidad encima y las rebajas justo después. Había que decidir qué piezas merecían presupuesto y cuáles se quedaban como publicación normal.',
     ],
     fases: [
       { titulo: 'Un plan antes de abrir campañas', texto: 'La propuesta separaba la inversión en anuncios de la gestión. En Meta Ads distinguimos dos tipos de campaña. Las de <strong>interacción</strong> se mantienen cada mes para que más gente conozca la marca, y las de <strong>contactos</strong> se reservan para fechas como rebajas, Black Friday o San Valentín.' },
-      { titulo: 'Pocos vídeos y bien elegidos', texto: 'El presupuesto se concentró en los reels, donde mejor se ve el producto. En enero, casi dos tercios fueron para el de rebajas y el resto para uno de un collar, repartidos por días. En abril elegimos dos vídeos y contemplamos mover una parte a la campaña previa a un pop-up.' },
+      { titulo: 'Pocos vídeos y bien elegidos', texto: 'El presupuesto se concentró en los reels, donde mejor se ve el producto. En enero, casi dos tercios fueron para el de rebajas y el resto para uno de un collar, repartidos por días. En abril elegimos dos vídeos y contemplamos mover una parte a la campaña previa a un evento de venta.' },
       { titulo: 'La tienda a la que llega el anuncio', texto: 'También revisamos la web. El menú tenía nueve categorías sueltas y propusimos agruparlas en cuatro, con la personalización en un apartado propio, y crear una página que contara quién hay detrás de la marca. Lo hacemos igual cuando llevamos la <a href="/servicios/publicidad-online/">publicidad online</a> de una empresa.' },
     ],
     resultado: 'La marca tuvo su calendario de promoción para Navidad, rebajas y primavera, con el presupuesto repartido por pieza y por día. No publicamos aquí cifras de ventas ni de rendimiento de las campañas.',
     faqs: [
-      { question: '¿Qué conviene promocionar en Meta Ads si el presupuesto es ajustado?', answer: 'Pocas piezas, y las que mejor enseñan el producto. Con Trescatorce nos quedamos con dos reels en enero y otros dos en abril. Repartir el mismo dinero entre diez publicaciones deja a cada una con muy poco para llegar a nadie.' },
+      { question: '¿Qué conviene promocionar en Meta Ads si el presupuesto es ajustado?', answer: 'Pocas piezas, y las que mejor enseñan el producto. Con esta tienda nos quedamos con dos reels en enero y otros dos en abril. Repartir el mismo dinero entre diez publicaciones deja a cada una con muy poco para llegar a nadie.' },
       { question: '¿Cuándo usar campañas de interacción y cuándo de venta?', answer: 'Las de interacción sirven todo el año para darse a conocer. Las que buscan contactos o ventas funcionan mejor cuando la persona tiene un motivo para decidirse, como las rebajas o un regalo de Navidad.' },
-      { question: '¿Hay que revisar la tienda online antes de invertir en anuncios?', answer: 'Sí, porque el anuncio solo lleva a la persona hasta la tienda. Si el menú la confunde o no sabe a quién le compra, se paga la visita y se pierde la venta. En Trescatorce propusimos ordenar el menú y presentar a la marca.' },
+      { question: '¿Hay que revisar la tienda online antes de invertir en anuncios?', answer: 'Sí, porque el anuncio solo lleva a la persona hasta la tienda. Si el menú la confunde o no sabe a quién le compra, se paga la visita y se pierde la venta. Aquí propusimos ordenar el menú y presentar a la marca.' },
     ],
   },
-  'marengo-moda': {
-    empresa: 'Boutique del centro de Zaragoza que lleva más de 20 años vistiendo a novias, madrinas e invitadas.',
-    logo: '/logos/marengo.png',
-    web: 'https://marengomoda.com/',
+  'redes-tienda-novias': {
+    empresa: 'Boutique de Zaragoza que viste a novias, madrinas e invitadas. Contamos el trabajo sin dar su nombre.',
     cifras: [
       { valor: '8', etiqueta: 'meses de contenido, de enero a agosto de 2025' },
       { valor: '2', etiqueta: 'publicaciones por semana en el plan, una de ellas en vídeo' },
       { valor: '1', etiqueta: 'rodaje al mes previsto en la tienda' },
     ],
     reto: [
-      'A Marengo la seguían en Instagram sobre todo mujeres de 35 a 65 años. Queríamos llegar también a las que rondan los veinte y los treinta, que son quienes empiezan a tener bodas en la agenda.',
+      'A la boutique la seguían en Instagram sobre todo mujeres de 35 a 65 años. Queríamos llegar también a las que rondan los veinte y los treinta, que son quienes empiezan a tener bodas en la agenda.',
       'La cuenta publicaba una foto fija cada dos o tres días. Se veía el vestido y muy poco de la tienda, de los arreglos o de quien atiende.',
     ],
     fases: [
@@ -163,11 +159,11 @@ export const DETALLES: Record<string, DetalleCaso> = {
       { titulo: 'Rodar en la tienda', texto: 'Grabábamos allí mismo. El plan contaba con una sesión de dos horas al mes, y cada pieza se preparaba con su texto y su fecha de publicación.' },
       { titulo: 'Un calendario pegado a la temporada', texto: 'En enero tocaban madrinas y zapatos personalizados. En primavera, bolsos, bautizos y comuniones. En junio y julio, novias e invitadas de verano. Es la forma de trabajar que seguimos en <a href="/servicios/redes-sociales/">redes sociales y contenido</a>.' },
     ],
-    resultado: 'Preparamos el contenido de Marengo de enero a agosto de 2025, con al menos dos rodajes en la tienda entre abril y julio. No publicamos aquí cifras de la cuenta.',
+    resultado: 'Preparamos el contenido de la boutique de enero a agosto de 2025, con al menos dos rodajes en la tienda entre abril y julio. No publicamos aquí cifras de la cuenta.',
     faqs: [
-      { question: '¿Qué puede publicar una tienda de novias en Instagram?', answer: 'Lo que la clienta pregunta antes de comprar. En Marengo hablamos de los tipos de madrina, los zapatos personalizados, los complementos y qué ponerse según la época del año. La tienda y quien atiende también dan motivos para pedir cita.' },
-      { question: '¿Cuántas veces por semana debe publicar una tienda de moda?', answer: 'Las que pueda mantener con buena calidad. Para Marengo planteamos dos publicaciones por semana, con un reel como mínimo, y las historias aparte.' },
-      { question: '¿Hace falta un estudio para grabar el contenido de una tienda?', answer: 'No. En Marengo grabábamos en la propia tienda, con sesiones pensadas para dos horas. Así se reconoce el sitio al que luego va la clienta.' },
+      { question: '¿Qué puede publicar una tienda de novias en Instagram?', answer: 'Lo que la clienta pregunta antes de comprar. En este caso hablamos de los tipos de madrina, los zapatos personalizados, los complementos y qué ponerse según la época del año. La tienda y quien atiende también dan motivos para pedir cita.' },
+      { question: '¿Cuántas veces por semana debe publicar una tienda de moda?', answer: 'Las que pueda mantener con buena calidad. Para esta boutique planteamos dos publicaciones por semana, con un reel como mínimo, y las historias aparte.' },
+      { question: '¿Hace falta un estudio para grabar el contenido de una tienda?', answer: 'No. Con esta boutique grabábamos en la propia tienda, con sesiones pensadas para dos horas. Así se reconoce el sitio al que luego va la clienta.' },
     ],
   },
   'redes-sector-agrario': {
