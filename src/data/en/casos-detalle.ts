@@ -64,37 +64,37 @@ const EN: Record<string, Textos> = {
       { question: 'Can you rebuild a website without losing its rankings?', answer: 'The risk drops a lot if page addresses are kept and any that change are redirected to their equivalent. On Integra’s website we kept the addresses Google already knew and set a permanent redirect on the ones that changed. We then checked in Search Console how Google was processing them.' },
     ],
   },
-  trescatorce: {
-    empresa: 'A jewellery brand where each person builds their own necklace from chain halves and charms.',
+  'meta-ads-tienda-joyeria': {
+    empresa: 'A customisable jewellery brand that sells online. We describe the work without giving its name.',
     cifras: [
       { valor: '3', etiqueta: 'promotion calendars, for December, January and April' },
       { valor: '9 to 4', etiqueta: 'items in the shop menu, in our proposal' },
     ],
     reto: [
-      'Trescatorce sells necklaces that each person puts together. You choose the halves, add a charm and it’s yours. That is easier to understand in a video than on a product page.',
+      'This brand sells necklaces that each person puts together to their taste, piece by piece. That is easier to understand in a video than on a product page.',
       'We started in December, with Christmas on top of us and the sales right after. We had to decide which pieces deserved budget and which would stay as ordinary posts.',
     ],
     fases: [
       { titulo: 'A plan before opening campaigns', texto: 'The proposal kept ad spend separate from management. On Meta Ads we planned two types of campaign. <strong>Engagement</strong> campaigns run every month so more people get to know the brand, and <strong>lead</strong> campaigns are saved for dates such as the sales, Black Friday or Valentine’s Day.' },
-      { titulo: 'A few videos, well chosen', texto: 'The budget went mostly to reels, where the product looks best. In January, almost two thirds went to the sales reel and the rest to one about a necklace, spread by day. In April we chose two videos and considered moving part of the budget to the campaign before a pop-up.' },
+      { titulo: 'A few videos, well chosen', texto: 'The budget went mostly to reels, where the product looks best. In January, almost two thirds went to the sales reel and the rest to one about a necklace, spread by day. In April we chose two videos and considered moving part of the budget to the campaign before a sales event.' },
       { titulo: 'The shop the ad leads to', texto: 'We also reviewed the website. The menu had nine separate categories and we proposed grouping them into four, with customisation in its own section, and adding a page about who is behind the brand. We do the same when we run a company’s <a href="/en/services/online-advertising/">online advertising</a>.' },
     ],
     resultado: 'The brand had its promotion calendar for Christmas, the sales and spring, with the budget split by piece and by day. We are not publishing sales or campaign performance figures here.',
     faqs: [
-      { question: 'What should you promote on Meta Ads with a tight budget?', answer: 'A few pieces, the ones that show the product best. With Trescatorce we settled on two reels in January and another two in April. Spreading the same money over ten posts leaves too little for any of them to reach anyone.' },
+      { question: 'What should you promote on Meta Ads with a tight budget?', answer: 'A few pieces, the ones that show the product best. With this shop we settled on two reels in January and another two in April. Spreading the same money over ten posts leaves too little for any of them to reach anyone.' },
       { question: 'When should you use engagement campaigns and when sales campaigns?', answer: 'Engagement campaigns work all year to make a brand known. Campaigns for leads or sales work better when people have a reason to decide, such as the sales or a Christmas present.' },
-      { question: 'Should you review the online shop before investing in ads?', answer: 'Yes, because the ad only takes people as far as the shop. If the menu confuses them or they don’t know who they are buying from, you pay for the visit and lose the sale. For Trescatorce we proposed tidying the menu and introducing the brand.' },
+      { question: 'Should you review the online shop before investing in ads?', answer: 'Yes, because the ad only takes people as far as the shop. If the menu confuses them or they don’t know who they are buying from, you pay for the visit and lose the sale. Here we proposed tidying the menu and introducing the brand.' },
     ],
   },
-  'marengo-moda': {
-    empresa: 'A boutique in central Zaragoza that has dressed brides, their mothers and guests for more than 20 years.',
+  'redes-tienda-novias': {
+    empresa: 'A boutique in Zaragoza that dresses brides, their mothers and guests. We describe the work without giving its name.',
     cifras: [
       { valor: '8', etiqueta: 'months of content, from January to August 2025' },
       { valor: '2', etiqueta: 'posts a week in the plan, one of them a video' },
       { valor: '1', etiqueta: 'shoot a month planned in the shop' },
     ],
     reto: [
-      'Marengo’s Instagram followers were mostly women aged 35 to 65. We also wanted to reach women in their twenties and thirties, who are starting to have weddings in the diary.',
+      'The boutique’s Instagram followers were mostly women aged 35 to 65. We also wanted to reach women in their twenties and thirties, who are starting to have weddings in the diary.',
       'The account posted a still photo every two or three days. You saw the dress and very little of the shop, the alterations or the people who serve you.',
     ],
     fases: [
@@ -103,11 +103,11 @@ const EN: Record<string, Textos> = {
       { titulo: 'Filming in the shop', texto: 'We filmed right there. The plan allowed for one two-hour session a month, and each piece was prepared with its copy and its publication date.' },
       { titulo: 'A calendar tied to the season', texto: 'January was for the mothers of the couple and customised shoes. Spring was for bags, christenings and first communions. June and July, for summer brides and guests. It is how we work in <a href="/en/services/social-media/">social media and content</a>.' },
     ],
-    resultado: 'We prepared Marengo’s content from January to August 2025, with at least two shoots in the shop between April and July. We are not publishing account figures here.',
+    resultado: 'We prepared the boutique’s content from January to August 2025, with at least two shoots in the shop between April and July. We are not publishing account figures here.',
     faqs: [
-      { question: 'What can a bridal shop post on Instagram?', answer: 'What customers ask before buying. For Marengo the topics included styles for the mother of the couple, customised shoes, accessories and what to wear at each time of year. The shop and its staff also give people reasons to book an appointment.' },
-      { question: 'How often should a fashion shop post each week?', answer: 'As often as it can keep up with good quality. For Marengo we planned two posts a week, with at least one reel, plus stories.' },
-      { question: 'Do you need a studio to film content for a shop?', answer: 'No. At Marengo we filmed in the shop itself, in sessions planned for two hours. That way customers recognise the place they will visit.' },
+      { question: 'What can a bridal shop post on Instagram?', answer: 'What customers ask before buying. In this case the topics included styles for the mother of the couple, customised shoes, accessories and what to wear at each time of year. The shop and its staff also give people reasons to book an appointment.' },
+      { question: 'How often should a fashion shop post each week?', answer: 'As often as it can keep up with good quality. For this boutique we planned two posts a week, with at least one reel, plus stories.' },
+      { question: 'Do you need a studio to film content for a shop?', answer: 'No. With this boutique we filmed in the shop itself, in sessions planned for two hours. That way customers recognise the place they will visit.' },
     ],
   },
   'redes-sector-agrario': {
