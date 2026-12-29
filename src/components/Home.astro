@@ -11,12 +11,18 @@ import AreasTarjetas from '../components/AreasTarjetas.astro';
 import { BOOKING_URL } from '../consts';
 import { HOME } from '../data/home';
 import { enlace, ui, type Lang } from '../i18n';
+import { casos } from '../data/casos';
+import { casosEn } from '../data/en/casos';
 
 // Home en los dos idiomas (2026-10-25): la estructura vive aquí y los textos en
 // data/home.ts. La versión inglesa no lleva el autodiagnóstico (solo en español).
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = HOME[lang];
+
+// Seis casos en la home; todos, en /trabajo/.
+const enHome = ['zebra-ventures', 'web-integra', 'broco', 'muebles-rey', 'muebles-tuco', 'slm'];
+const casosHome = (lang === 'en' ? casosEn : casos).filter((c) => enHome.includes(c.slug));
 
 const trustLogos = [
   { src: '/logos/zebra.png', width: 290, alt: t.logo('Zebra AI Transformation Company') },
@@ -60,7 +66,7 @@ const trustLogos = [
     </div>
   </section>
 
-  <CasosTabs />
+  <CasosTabs casos={casosHome} />
 
   <section class="hx-manifiesto">
     <h2>{t.manifiesto}</h2>

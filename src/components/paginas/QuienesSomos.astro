@@ -23,7 +23,8 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const en = lang === 'en';
 const ir = (ruta: string) => enlace(lang, ruta);
-const lista = en ? casosEn : casos;
+// Solo la trayectoria: los encargos de clientes (`proyecto`) están en /trabajo/ (página congelada).
+const lista = (en ? casosEn : casos).filter((c) => !c.proyecto);
 
 const redEs = [
   { title: 'Solo entra quien hemos visto trabajar', text: 'Nadie llega a la red por su portfolio. Llega porque hemos comprobado sus resultados en proyectos reales.' },

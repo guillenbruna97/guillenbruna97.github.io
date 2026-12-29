@@ -1,6 +1,10 @@
 import brocoCaseImage from '../assets/casos/broco-producto.jpeg';
 import zebraCaseImage from '../assets/casos/zebra-sis.jpg';
-import integraCaseImage from '../assets/casos/integra-web.png';
+import integraCaseImage from '../assets/casos/integra.jpeg';
+import integraWebCaseImage from '../assets/casos/integra-web.png';
+import trescatorceCaseImage from '../assets/casos/trescatorce-tienda.png';
+import marengoCaseImage from '../assets/casos/marengo-prendas.jpg';
+import agrarioCaseImage from '../assets/casos/agrario-calendario.png';
 import grupoReyCaseImage from '../assets/casos/grupo-rey.jpeg';
 import slmCaseImage from '../assets/sobre-mi/momento-slm.png';
 import tucoCaseImage from '../assets/casos/tuco-taller-castellon.jpg';
@@ -15,8 +19,10 @@ import tucoCaseImage from '../assets/casos/tuco-taller-castellon.jpg';
 // los servicios actuales. Desde el 2026-11-02 son etapas de la trayectoria de
 // Guillén (empleos y su marca propia), no casos de clientes de GBT: `role` es
 // el cargo literal y `periodo`, las fechas del puesto.
-// `proyecto`: encargo de un cliente de GBT Consultoría, no un empleo (Integra, desde el
-// 2026-12-28): en `role` va la relación y en `periodo`, cuándo se publicó.
+// `proyecto`: encargo de un cliente, no un empleo (desde el 2026-12-28): en `role` va la
+// relación y en `periodo`, las fechas. `cerrado`: el encargo terminó («Cómo quedó»).
+// `externo`: colaboración sin ser empleado, contada como etapa (Integra, 2021-2022).
+// El primer slug de `areas` es el servicio principal: agrupa el listado de /trabajo/.
 // `services` usa los slugs de SERVICES (consts.ts): enlaza el caso con su ficha de servicio y la ficha con el caso. Vacío a
 // propósito cuando el caso es trayectoria y no prueba de un servicio.
 // `areas` usa los slugs de AREAS (data/areas.ts) y enlaza el caso desde la
@@ -47,8 +53,8 @@ export const casos = [
     skills: ['Diagnóstico de ICP', 'Posicionamiento', 'Mensaje de marca', 'Go-to-market', 'Estrategia de contenidos', 'CRM y funnel', 'Web', 'Eventos'],
   },
   {
-    slug: 'integra',
-    company: 'Integra Consultoría Gerencial',
+    slug: 'web-integra',
+    company: 'Web de Integra',
     proyecto: true,
     role: 'Proyecto de GBT Consultoría',
     periodo: 'Web publicada en octubre de 2026',
@@ -58,7 +64,7 @@ export const casos = [
     reto: 'Rehacer la web de una consultora para que cada empresario sepa por dónde empezar',
     capacidades: 'Diseño y desarrollo web, SEO, GEO y AEO, Cliente objetivo, Captación',
     ariaLabel: 'Ver el proyecto web de Integra Consultoría Gerencial',
-    image: integraCaseImage as ImageMetadata | undefined,
+    image: integraWebCaseImage as ImageMetadata | undefined,
     imagePos: '0% 50%',
     // En la tarjeta vertical del listado, la parte sin titular.
     cardPos: '100% 50%',
@@ -74,6 +80,114 @@ export const casos = [
     detailTags: ['Diseño web', 'SEO, GEO y AEO'],
     detailHeading: 'Web nueva para una consultora de empresa familiar',
     skills: ['Cliente objetivo', 'Arquitectura web', 'Diseño UX/UI', 'Desarrollo web', 'SEO, GEO y AEO', 'Cualificación de contactos', 'Analítica'],
+  },
+  {
+    slug: 'trescatorce',
+    company: 'Trescatorce',
+    proyecto: true,
+    cerrado: true,
+    role: 'Encargo de cliente, en equipo',
+    periodo: 'Diciembre de 2024 a abril de 2025',
+    services: [] as string[],
+    areas: ['publicidad-online'],
+    sector: 'Joyería personalizable, eCommerce',
+    reto: 'Decidir qué anunciar cada mes en Meta Ads en una tienda online de joyería',
+    capacidades: 'Meta Ads, Plan de medios, Calendario de promoción, Revisión de la tienda',
+    ariaLabel: 'Ver el caso de Meta Ads de Trescatorce',
+    image: trescatorceCaseImage as ImageMetadata | undefined,
+    imageAlt: 'Portada de la tienda online de Trescatorce, con collares y charms dorados y el botón «Crea tu Tresca»',
+    cardTags: ['Meta Ads', 'eCommerce'],
+    cardHeadline: 'Meta Ads para una tienda online de joyería',
+    cardDesc: 'Plan de medios y calendario de promoción en Instagram para una marca de collares y charms, de Navidad a las rebajas y la primavera, con revisión de la tienda online.',
+    cardHighlight: 'Tres calendarios de promoción, para Navidad, las rebajas y la primavera',
+    detailTitle: 'Caso de Meta Ads para una tienda de joyería | GBT Consultoría',
+    detailDescription: 'Cómo planificamos los anuncios de Instagram de Trescatorce, tienda online de collares y charms, en Navidad, las rebajas y la primavera.',
+    detailTags: ['Meta Ads', 'eCommerce'],
+    detailHeading: 'Meta Ads para una tienda online de joyería',
+    skills: ['Meta Ads', 'Plan de medios', 'Calendario de promoción', 'Revisión de la tienda online'],
+  },
+  {
+    slug: 'marengo-moda',
+    company: 'Marengo Moda',
+    proyecto: true,
+    cerrado: true,
+    role: 'Encargo de cliente, en equipo',
+    periodo: 'Noviembre de 2024 a agosto de 2025',
+    services: [] as string[],
+    areas: ['redes-sociales'],
+    sector: 'Moda nupcial y de invitada, B2C',
+    reto: 'Acercar una boutique de novias e invitadas a clientas más jóvenes en Instagram',
+    capacidades: 'Estrategia de Instagram, Calendario, Rodajes en tienda, Textos',
+    ariaLabel: 'Ver el caso de redes sociales de Marengo Moda',
+    image: marengoCaseImage as ImageMetadata | undefined,
+    imageAlt: 'Vestidos y complementos de invitada de Marengo Moda y la fachada de la tienda en Zaragoza',
+    cardTags: ['Redes sociales', 'Comercio local'],
+    cardHeadline: 'Instagram para una boutique de novias e invitadas',
+    cardDesc: 'Estrategia de Instagram, calendario mensual, rodajes en la tienda y textos para una boutique de Zaragoza que viste a novias, madrinas e invitadas.',
+    cardHighlight: 'Ocho meses de contenido, con rodajes en la propia tienda',
+    detailTitle: 'Caso de redes sociales de una tienda de novias | GBT Consultoría',
+    detailDescription: 'Estrategia de Instagram y contenido para Marengo Moda, boutique de novias e invitadas en Zaragoza, con rodajes en la tienda y calendario mensual.',
+    detailTags: ['Redes sociales', 'Comercio local'],
+    detailHeading: 'Instagram para una boutique de novias e invitadas',
+    skills: ['Estrategia de Instagram', 'Calendario de contenido', 'Rodaje en tienda', 'Redacción'],
+  },
+  {
+    slug: 'redes-sector-agrario',
+    company: 'Tres empresas agrarias',
+    proyecto: true,
+    cerrado: true,
+    role: 'Encargo de cliente, en equipo',
+    periodo: 'De 2022 a 2023',
+    services: [] as string[],
+    areas: ['redes-sociales'],
+    sector: 'Agricultura, ganadería y viveros, B2B',
+    reto: 'Contar en redes el trabajo técnico de tres empresas del sector agrario',
+    capacidades: 'Calendario editorial, Instagram y Facebook, LinkedIn, Contenido para la web',
+    ariaLabel: 'Ver el caso de redes sociales en el sector agrario',
+    image: agrarioCaseImage as ImageMetadata | undefined,
+    imagePos: '0% 50%',
+    cardPos: '0% 50%',
+    imageAlt: 'Calendario de contenido de un vivero y una empresa agraria, con almendro en junio, albaricoque en julio, injertos en agosto, portainjertos en septiembre, ferias en octubre y cosecha en noviembre',
+    cardTags: ['Redes sociales', 'Sector agrario'],
+    cardHeadline: 'Redes sociales para empresas del sector agrario',
+    cardDesc: 'Contenido semanal para una empresa de suministros agrarios y dos viveros, con la información de sus técnicos y un texto distinto para cada canal.',
+    cardHighlight: 'Más de 35 semanas de contenido, con un texto para cada canal',
+    detailTitle: 'Caso de redes sociales en el sector agrario | GBT Consultoría',
+    detailDescription: 'Cómo llevamos las redes de una empresa de suministros agrarios y dos viveros, con un calendario según la temporada del campo y la voz de sus técnicos.',
+    detailTags: ['Redes sociales', 'Sector agrario'],
+    detailHeading: 'Redes sociales para empresas del sector agrario',
+    skills: ['Calendario editorial', 'Redacción técnica', 'LinkedIn', 'Instagram y Facebook', 'Formación al equipo'],
+  },
+  {
+    slug: 'integra',
+    company: 'Integra Consultoría Gerencial',
+    externo: true,
+    role: 'Colaboración externa como especialista en marketing digital, al servicio de los clientes de la consultora',
+    periodo: 'Noviembre de 2021 a septiembre de 2022',
+    services: [] as string[],
+    areas: ['estrategia-y-marca', 'redes-sociales'],
+    sector: 'Consultoría, B2B',
+    reto: 'Convertir una consultoría gerencial en proveedora de servicios digitales para sus propios clientes',
+    capacidades: 'Estrategia digital, Redes sociales, Web',
+    ariaLabel: 'Ver caso de Integra Consultoría Gerencial',
+    image: integraCaseImage as ImageMetadata | undefined,
+    imageAlt: 'Congreso y proyecto de comunicación de Integra Consultoría Gerencial con Guillén Bruna Tricas',
+    cardTags: ['Consultoría'],
+    cardHeadline: 'Acompañamiento estratégico a dirección',
+    cardDesc: 'Diagnóstico y acompañamiento a dirección en procesos de transformación organizativa y redefinición de modelo comercial.',
+    cardHighlight: 'Una línea de servicios digitales nueva, con 4-5 empresas cliente atendidas',
+    detailTitle: 'Integra — Consultoría Digital | GBT Consultoría',
+    detailDescription: 'Etapa de Guillén Bruna en una consultoría gerencial: puesta en marcha de su línea de servicios digitales, con estrategia, redes sociales y web para sus clientes.',
+    detailTags: ['Consultoría', 'Estrategia digital'],
+    detailHeading: 'Expansión digital',
+    skills: [
+      'Estrategia digital',
+      'Planificación de comunicación',
+      'Consultoría',
+      'Redes sociales',
+      'Desarrollo web',
+      'Ampliación de línea de servicios',
+    ],
   },
   {
     slug: 'broco',

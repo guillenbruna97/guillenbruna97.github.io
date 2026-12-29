@@ -85,7 +85,7 @@ export const DETALLES: Record<string, DetalleCaso> = {
       imagenAlt: 'Equipo de Zebra AI Transformation Company en el Spain Innovation Summit',
     },
   },
-  integra: {
+  'web-integra': {
     empresa: 'Consultora que acompaña a empresas familiares en decisiones como el relevo, la venta o la entrada de un socio.',
     logo: '/logos/integra.png',
     web: 'https://www.integracg.es/',
@@ -119,6 +119,96 @@ export const DETALLES: Record<string, DetalleCaso> = {
       { question: '¿Qué es un recomendador de servicios en una web?', answer: 'Es un cuestionario corto que le dice al visitante por qué servicio empezar según lo que contesta. El de Integra tiene seis preguntas, entre ellas qué le preocupa, cuánto factura la empresa y para cuándo quiere resolverlo. Si la persona deja sus datos, la consultora recibe también las respuestas y prepara mejor la llamada.' },
       { question: '¿Se puede rehacer una web sin perder el posicionamiento?', answer: 'El riesgo baja mucho si se conservan las direcciones de las páginas y las que cambian se redirigen a su equivalente. En la web de Integra mantuvimos las direcciones que ya conocía Google y pusimos una redirección permanente en las que cambiaron. Después revisamos en Search Console cómo las estaba procesando.' },
     ],
+  },
+  trescatorce: {
+    empresa: 'Marca de joyería en la que cada persona monta su collar con mitades y charms.',
+    logo: '/logos/trescatorce.png',
+    web: 'https://www.trescatorce.shop/',
+    cifras: [
+      { valor: '3', etiqueta: 'calendarios de promoción, para diciembre, enero y abril' },
+      { valor: 'De 9 a 4', etiqueta: 'entradas en el menú de la tienda, según nuestra propuesta' },
+    ],
+    reto: [
+      'Trescatorce vende collares que se montan a gusto de cada persona. Eliges las mitades, añades un charm y sale el tuyo. Eso se entiende mejor en un vídeo que en una ficha de producto.',
+      'Empezamos en diciembre, con la Navidad encima y las rebajas justo después. Había que decidir qué piezas merecían presupuesto y cuáles se quedaban como publicación normal.',
+    ],
+    fases: [
+      { titulo: 'Un plan antes de abrir campañas', texto: 'La propuesta separaba la inversión en anuncios de la gestión. En Meta Ads distinguimos dos tipos de campaña. Las de <strong>interacción</strong> se mantienen cada mes para que más gente conozca la marca, y las de <strong>contactos</strong> se reservan para fechas como rebajas, Black Friday o San Valentín.' },
+      { titulo: 'Pocos vídeos y bien elegidos', texto: 'El presupuesto se concentró en los reels, donde mejor se ve el producto. En enero, casi dos tercios fueron para el de rebajas y el resto para uno de un collar, repartidos por días. En abril elegimos dos vídeos y contemplamos mover una parte a la campaña previa a un pop-up.' },
+      { titulo: 'La tienda a la que llega el anuncio', texto: 'También revisamos la web. El menú tenía nueve categorías sueltas y propusimos agruparlas en cuatro, con la personalización en un apartado propio, y crear una página que contara quién hay detrás de la marca. Lo hacemos igual cuando llevamos la <a href="/servicios/publicidad-online/">publicidad online</a> de una empresa.' },
+    ],
+    resultado: 'La marca tuvo su calendario de promoción para Navidad, rebajas y primavera, con el presupuesto repartido por pieza y por día. No publicamos aquí cifras de ventas ni de rendimiento de las campañas.',
+    faqs: [
+      { question: '¿Qué conviene promocionar en Meta Ads si el presupuesto es ajustado?', answer: 'Pocas piezas, y las que mejor enseñan el producto. Con Trescatorce nos quedamos con dos reels en enero y otros dos en abril. Repartir el mismo dinero entre diez publicaciones deja a cada una con muy poco para llegar a nadie.' },
+      { question: '¿Cuándo usar campañas de interacción y cuándo de venta?', answer: 'Las de interacción sirven todo el año para darse a conocer. Las que buscan contactos o ventas funcionan mejor cuando la persona tiene un motivo para decidirse, como las rebajas o un regalo de Navidad.' },
+      { question: '¿Hay que revisar la tienda online antes de invertir en anuncios?', answer: 'Sí, porque el anuncio solo lleva a la persona hasta la tienda. Si el menú la confunde o no sabe a quién le compra, se paga la visita y se pierde la venta. En Trescatorce propusimos ordenar el menú y presentar a la marca.' },
+    ],
+  },
+  'marengo-moda': {
+    empresa: 'Boutique del centro de Zaragoza que lleva más de 20 años vistiendo a novias, madrinas e invitadas.',
+    logo: '/logos/marengo.png',
+    web: 'https://marengomoda.com/',
+    cifras: [
+      { valor: '8', etiqueta: 'meses de contenido, de enero a agosto de 2025' },
+      { valor: '2', etiqueta: 'publicaciones por semana en el plan, una de ellas en vídeo' },
+      { valor: '1', etiqueta: 'rodaje al mes previsto en la tienda' },
+    ],
+    reto: [
+      'A Marengo la seguían en Instagram sobre todo mujeres de 35 a 65 años. Queríamos llegar también a las que rondan los veinte y los treinta, que son quienes empiezan a tener bodas en la agenda.',
+      'La cuenta publicaba una foto fija cada dos o tres días. Se veía el vestido y muy poco de la tienda, de los arreglos o de quien atiende.',
+    ],
+    fases: [
+      { titulo: 'De qué hablar', texto: 'La estrategia fijó <strong>cuatro temas</strong>, que eran consejos para vestir en una boda, tendencias, charlas de moda y novias de la casa. Las historias quedaron para el día a día de la tienda y las clientas.' },
+      { titulo: 'Las dudas de la clienta', texto: 'Muchas publicaciones respondían a una duda de quien va a una boda. Si se pueden llevar zapatos planos a una boda, qué se pone una madre de comunión o cómo abrigarse en una boda de invierno.' },
+      { titulo: 'Rodar en la tienda', texto: 'Grabábamos allí mismo. El plan contaba con una sesión de dos horas al mes, y cada pieza se preparaba con su texto y su fecha de publicación.' },
+      { titulo: 'Un calendario pegado a la temporada', texto: 'En enero tocaban madrinas y zapatos personalizados. En primavera, bolsos, bautizos y comuniones. En junio y julio, novias e invitadas de verano. Es la forma de trabajar que seguimos en <a href="/servicios/redes-sociales/">redes sociales y contenido</a>.' },
+    ],
+    resultado: 'Preparamos el contenido de Marengo de enero a agosto de 2025, con al menos dos rodajes en la tienda entre abril y julio. No publicamos aquí cifras de la cuenta.',
+    faqs: [
+      { question: '¿Qué puede publicar una tienda de novias en Instagram?', answer: 'Lo que la clienta pregunta antes de comprar. En Marengo hablamos de los tipos de madrina, los zapatos personalizados, los complementos y qué ponerse según la época del año. La tienda y quien atiende también dan motivos para pedir cita.' },
+      { question: '¿Cuántas veces por semana debe publicar una tienda de moda?', answer: 'Las que pueda mantener con buena calidad. Para Marengo planteamos dos publicaciones por semana, con un reel como mínimo, y las historias aparte.' },
+      { question: '¿Hace falta un estudio para grabar el contenido de una tienda?', answer: 'No. En Marengo grabábamos en la propia tienda, con sesiones pensadas para dos horas. Así se reconoce el sitio al que luego va la clienta.' },
+    ],
+  },
+  'redes-sector-agrario': {
+    empresa: 'Una empresa de suministros para agricultura y ganadería y dos viveros. Contamos el trabajo sin dar sus nombres.',
+    cifras: [
+      { valor: 'Más de 35', etiqueta: 'semanas de contenido preparadas desde mayo de 2022' },
+      { valor: '4', etiqueta: 'canales, Instagram, Facebook, LinkedIn y la web' },
+    ],
+    reto: [
+      'Quien sigue a estas empresas sabe de campo. Un agricultor nota enseguida cuándo un texto lo ha escrito alguien que no ha pisado una finca, y nosotros veníamos del marketing.',
+      'El conocimiento lo tenían sus técnicos. Había que sacarlo cada semana, darle forma de publicación y no cambiarle el sentido por el camino.',
+    ],
+    fases: [
+      { titulo: 'Un responsable por tema', texto: 'En la empresa de suministros, cada área tenía a una persona que nos pasaba la información y las fotos. Uno hablaba de sanidad animal, otro de semillas y otro de cerramientos para granjas. Nosotros lo escribíamos para que se entendiera sin perder el dato técnico.' },
+      { titulo: 'El calendario lo marca el campo', texto: 'En el vivero se publicaba lo que tocaba en cada momento. <strong>Almendro y paraguayo en junio, albaricoque en julio, injertos y reservas en agosto</strong>. En otoño llegaban los portainjertos, las ferias del sector y la cosecha.' },
+      { titulo: 'Un texto para cada canal', texto: 'La misma noticia se escribía de una forma para Instagram y Facebook y de otra para LinkedIn, donde están los proveedores y los profesionales. Algunos temas iban también a la web.' },
+      { titulo: 'LinkedIn y correo', texto: 'El trabajo incluyó dos sesiones sobre LinkedIn para el equipo de la empresa y un correo de campaña sobre el almendro.' },
+    ],
+    resultado: 'Las empresas tuvieron contenido propio semana a semana, escrito a partir de lo que contaban sus técnicos. No damos sus nombres ni cifras de sus cuentas.',
+    faqs: [
+      { question: '¿Qué puede publicar en redes una empresa del sector agrario?', answer: 'Lo que está pasando en el campo esa semana. Qué variedad está lista, qué plaga vigilar, cómo ha ido un ensayo o en qué feria va a estar. Son temas que el cliente ya tiene en la cabeza y que la empresa conoce de primera mano.' },
+      { question: '¿Quién escribe el contenido técnico de una empresa agraria?', answer: 'Lo mejor es repartirlo. El técnico pone el dato y las fotos, y quien lleva las redes lo escribe y lo adapta a cada canal. En este caso cada tema tenía un responsable dentro de la empresa.' },
+      { question: '¿Sirve LinkedIn para una empresa agraria?', answer: 'Sirve para llegar a proveedores, distribuidores y técnicos. Por eso escribíamos un texto propio para LinkedIn y dimos dos sesiones al equipo para que usara la red con sus propios contactos.' },
+    ],
+  },
+  integra: {
+    empresa: 'Consultora de dirección estratégica y gestión empresarial para pymes, empresas familiares y empresas medianas.',
+    logo: '/logos/integra.png',
+    web: 'https://www.integracg.es/',
+    cifras: [
+      { valor: '4-5', etiqueta: 'empresas cliente atendidas con la nueva línea' },
+      { valor: '1', etiqueta: 'línea de servicios digitales creada desde cero' },
+    ],
+    reto: [
+      'Integra quería añadir a su propuesta de valor una línea de servicios de comunicación digital, más allá de la consultoría gerencial tradicional. Me encargaron desarrollarla y ponerla en marcha.',
+    ],
+    fases: [
+      { titulo: 'Presencia digital propia', texto: 'El primer paso fue construir la presencia digital de Integra desde cero, con su web corporativa como punto de partida, para que la consultora tuviera credibilidad digital antes de ofrecérsela a sus clientes.' },
+      { titulo: 'Servicio a sus clientes', texto: 'A partir de ahí trabajé directamente con <strong>4-5 empresas cliente</strong> de Integra, con estrategia digital, planificación de comunicación, consultoría y gestión de redes sociales. Cada cliente tenía un punto de partida distinto, lo que requería un diagnóstico individualizado antes de cualquier ejecución.' },
+    ],
+    resultado: 'La línea de servicios digitales entró en el catálogo de Integra, con planes de comunicación, social media y relaciones públicas. En 2026 la consultora retiró esos servicios de su catálogo al renovar <a href="/trabajo/web-integra/">su web nueva</a>. Lo más valioso fue trabajar en consultoría pura, donde el cliente es una dirección general que toma decisiones con impacto real y el consultor tiene que ganarse la confianza antes de que se escuche cualquier recomendación.',
   },
   broco: {
     logo: '/logos/broco.png',
