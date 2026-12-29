@@ -6,6 +6,7 @@ interface Props {
   title: string;
   description: string;
   image?: string;
+  imageAlt?: string;
   url?: string;
   ogType?: string;
   noindex?: boolean;
@@ -19,6 +20,7 @@ const {
   // una tarjeta social en blanco. og-default.jpg es un retrato real en el
   // ratio 1200x630 que todas esas páginas heredan ahora.
   image = '/og-default.jpg',
+  imageAlt,
   url = Astro.url.href,
   ogType = 'website',
   noindex = false,
@@ -101,6 +103,7 @@ const orgLd = {
 <meta property="og:description" content={description} />
 <meta property="og:url" content={url} />
 <meta property="og:image" content={imageUrl} />
+{imageAlt && <meta property="og:image:alt" content={imageAlt} />}
 <meta property="og:locale" content={lang === 'en' ? 'en_GB' : 'es_ES'} />
 {alternas && <meta property="og:locale:alternate" content={lang === 'en' ? 'es_ES' : 'en_GB'} />}
 
@@ -108,5 +111,6 @@ const orgLd = {
 <meta name="twitter:title" content={title} />
 <meta name="twitter:description" content={description} />
 <meta name="twitter:image" content={imageUrl} />
+{imageAlt && <meta name="twitter:image:alt" content={imageAlt} />}
 
 <script type="application/ld+json" set:html={JSON.stringify(orgLd)} />
