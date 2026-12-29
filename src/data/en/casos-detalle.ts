@@ -121,6 +121,7 @@ const EN: Record<string, Textos> = {
       { valor: '4', etiqueta: 'channels, Instagram, Facebook, LinkedIn and the website' },
     ],
     reto: [
+      'All three wanted their brand to be recognised and their customers to trust them.',
       'The people who follow these companies know farming. A farmer soon notices when a text was written by someone who has never set foot on a farm, and we came from marketing.',
       'Their technicians had the knowledge. We had to draw it out every week, turn it into a post and keep its meaning along the way.',
     ],
@@ -130,11 +131,12 @@ const EN: Record<string, Textos> = {
       { titulo: 'A text for each channel', texto: 'The same news was written one way for Instagram and Facebook and another for LinkedIn, where suppliers and professionals are. Some topics also went on the website.' },
       { titulo: 'LinkedIn and email', texto: 'The work included two sessions on LinkedIn for the company’s team and a campaign email about almond trees.' },
     ],
-    resultado: 'The companies had their own content week by week, written from what their technicians told us. We are not giving their names or account figures.',
+    resultado: 'What worked best was consistency. Posting week after week, with what their technicians told us, strengthened the brands’ positioning among their customers. We are not giving their names or account figures.',
     faqs: [
+      { question: 'What can social media do for an agricultural company?', answer: 'It helps people recognise the brand and trust it. That is what these three companies wanted, and what helped most was posting consistently for months.' },
       { question: 'What can an agricultural company post on social media?', answer: 'What is happening in the field that week. Which variety is ready, which pest to watch, how a trial went or which fair it will attend. Customers already have these topics in mind and the company knows them first hand.' },
       { question: 'Who writes an agricultural company’s technical content?', answer: 'It is best to share it. The technician provides the facts and photos, and whoever runs social media writes it and adapts it to each channel. In this case each topic had someone in charge inside the company.' },
-      { question: 'Is LinkedIn useful for an agricultural company?', answer: 'It is useful for reaching suppliers, distributors and technicians. That is why we wrote a separate text for LinkedIn and gave the team two sessions so they could use it with their own contacts.' },
+      { question: 'Is LinkedIn useful for an agricultural company?', answer: 'It can be useful for reaching suppliers, distributors and technicians. In this case we wrote a separate text for LinkedIn and gave the team two sessions so they could use it with their own contacts.' },
     ],
   },
   integra: {
