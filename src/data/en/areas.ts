@@ -34,9 +34,9 @@ const EN: Record<string, Omit<Area, 'slug'>> = {
   'diseno-web': {
     name: 'Web design and development',
     seoTitle: 'Web design in Zaragoza for companies',
-    description: 'Web design and development in Zaragoza, Spain: corporate websites with UX/UI design, landing pages, online shops and maintenance. Fixed price.',
+    description: 'Web design in Zaragoza, Spain, for companies that want their website to bring in leads. Corporate sites, landing pages and online shops at a fixed price.',
     tagline: 'Websites that explain what you do, turn visits into leads and are ready to rank.',
-    intro: 'Your website is the first thing a client checks before calling you. We design it around what it has to achieve, build it fast and measurable, and leave it ready to rank.',
+    intro: 'We design and build company websites from Zaragoza, Spain. We start with who needs to call you and what they need to read before they do. Then we build it fast, with tracking in place and ready to show up on Google.',
     paraQuien: 'Companies whose website no longer explains what they do, does not bring in leads or cannot be changed without calling someone.',
     servicios: [
       { name: 'Corporate website', text: 'Architecture, UX/UI design and development of a website that explains what you do and turns visits into leads.' },
@@ -44,11 +44,33 @@ const EN: Record<string, Omit<Area, 'slug'>> = {
       { name: 'Online shop', text: 'Catalogue, payments and shipping connected so you can sell online without hassle.' },
       { name: 'Technical maintenance', text: 'Updates, security and changes on request. The website, domain and hosting are always yours.' },
     ],
+    bloques: [
+      {
+        titulo: 'What a company website should have',
+        parrafos: [
+          'A company website should say on the first screen who it helps, with what and how to take the next step. After that come one page per service, work that proves it and a contact option that is easy to find.',
+          'On the <a href="/en/case-studies/web-integra/">website we built for Integra</a>, a consultancy for family businesses, the home page lists seven situations in which its clients ask for help, and each one leads to the service that solves it. Anyone unsure where to start answers six questions and gets a recommendation. If they leave their details, the consultancy receives them together with the answers.',
+        ],
+      },
+      {
+        titulo: 'Redesigning a website already on Google',
+        parrafos: [
+          'To redesign a website without losing what it has earned on Google, you keep the addresses of the pages that already work and redirect the ones that change to their equivalent. That is how we did it for Integra, and afterwards we checked in Search Console how Google was processing the changes.',
+          'Sometimes there is no need to rebuild it. If it explains what you do and the problem is that nobody finds it, we would start with <a href="/en/services/seo-geo/">SEO and GEO</a>.',
+        ],
+      },
+      {
+        titulo: 'From Zaragoza, in person when it helps',
+        parrafos: [
+          'We are based in Zaragoza. We meet in person at the start and at the handover, and run the rest remotely. We work the same way with companies elsewhere in Aragón and in Spain.',
+        ],
+      },
+    ],
     faqs: [
-      { question: 'How much does a company website cost?', answer: `It depends on the number of pages, the features and who prepares the content. ${PROPOSAL}` },
-      { question: 'Will the website be mine?', answer: 'Yes. The domain, hosting and access are in your name from day one. We recommend where and how to sign up for them.' },
-      { question: 'Does the website include SEO?', answer: 'Every website comes with the technical SEO basics: speed, structure, titles and structured data. Ongoing positioning is a separate service, SEO and GEO.' },
-      { question: 'Do you handle maintenance?', answer: 'Only if you ask. Many companies prefer to manage the website themselves once it is delivered. If you want us to take care of updates and changes, it is a monthly service.' },
+      { question: 'How much does a company website cost?', answer: `It depends on the number of pages, what the website has to do and who prepares the copy and photos. A landing page for one campaign does not take the same work as a shop with payments and shipping. ${PROPOSAL}` },
+      { question: 'Will the website be mine?', answer: 'Yes. The domain, hosting and access are in your name from day one, and we recommend where and how to sign up for them. If you later want to work with another supplier, you give them the access and they carry on, without having to ask us for anything.' },
+      { question: 'Does the website include SEO?', answer: 'It includes the technical basics, which are speed, structure, titles and structured data. With that, Google can read it and understand what each page is about. Competing for the searches in your sector takes content and follow-up every month, and that is a separate service, SEO and GEO.' },
+      { question: 'Do you handle maintenance?', answer: 'Only if you ask us to. In that case we take care of updates, security and changes as a monthly service with no lock-in. If you prefer to run the website yourself, we hand it over with full access and you pay no maintenance fee.' },
     ],
   },
   'seo-geo': {

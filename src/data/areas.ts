@@ -28,6 +28,8 @@ export interface Area {
   intro: string;
   paraQuien: string;
   servicios: AreaServicio[];
+  /** Apartados propios del área, después de «Para quién es». Admiten enlaces en HTML. */
+  bloques?: { titulo: string; parrafos: string[] }[];
   faqs: AreaFaq[];
 }
 
@@ -61,9 +63,9 @@ export const AREAS: Area[] = [
     slug: 'diseno-web',
     name: 'Diseño y desarrollo web',
     seoTitle: 'Diseño web en Zaragoza para empresas',
-    description: 'Diseño y desarrollo web en Zaragoza para empresas: webs corporativas con diseño UX/UI, landing pages, tiendas online y mantenimiento. Precio cerrado.',
+    description: 'Diseño web en Zaragoza para empresas que quieren recibir contactos desde su web. Webs corporativas, landing pages y tiendas online con precio cerrado.',
     tagline: 'Webs que explican qué haces, convierten visitas en contactos y están listas para posicionar.',
-    intro: 'Tu web es lo primero que revisa un cliente antes de llamarte. La diseñamos a partir de lo que tiene que conseguir, la construimos rápida y medible, y la dejamos lista para posicionar.',
+    intro: 'Diseñamos y desarrollamos webs para empresas desde Zaragoza. Partimos de quién tiene que llamarte y de lo que necesita leer antes de hacerlo. Después la construimos rápida, con la medición puesta y lista para aparecer en Google.',
     paraQuien: 'Empresas cuya web ya no explica lo que hacen, no trae contactos o no se puede tocar sin llamar a alguien.',
     servicios: [
       { name: 'Web corporativa', text: 'Arquitectura, diseño UX/UI y desarrollo de una web que explica qué haces y convierte visitas en contactos.' },
@@ -71,11 +73,34 @@ export const AREAS: Area[] = [
       { name: 'Tienda online', text: 'Catálogo, pago y envíos conectados para vender en internet sin complicarte.' },
       { name: 'Mantenimiento técnico', text: 'Actualizaciones, seguridad y cambios bajo petición. La web, el dominio y el alojamiento son siempre tuyos.' },
     ],
+    bloques: [
+      {
+        titulo: 'Qué debe tener la web de una empresa',
+        parrafos: [
+          'La web de una empresa debe decir en la primera pantalla a quién ayuda, con qué y cómo dar el siguiente paso. Después vienen una página por servicio, trabajos que lo demuestren y un contacto fácil de encontrar.',
+          'En la <a href="/trabajo/web-integra/">web que hicimos para Integra</a>, una consultora de empresa familiar, la portada recoge siete situaciones en las que su cliente pide ayuda, y cada una lleva al servicio que la resuelve. Quien no sabe por dónde empezar contesta seis preguntas y recibe una recomendación. Si deja sus datos, a la consultora le llegan junto con las respuestas.',
+        ],
+      },
+      {
+        titulo: 'Rediseñar una web que ya está en Google',
+        parrafos: [
+          'Para rediseñar una web sin perder lo ganado en Google, se conservan las direcciones de las páginas que ya funcionan y las que cambian se redirigen a su equivalente. Así lo hicimos en la de Integra, y después revisamos en Search Console cómo procesaba Google los cambios.',
+          'A veces no hace falta rehacerla. Si explica bien lo que haces y el problema es que nadie la encuentra, empezaríamos por el <a href="/servicios/seo-geo/">posicionamiento SEO y GEO</a>.',
+        ],
+      },
+      {
+        titulo: 'Desde Zaragoza, en persona cuando hace falta',
+        parrafos: [
+          'Nuestra base está en Zaragoza. Nos vemos en persona en el arranque y en la entrega, y el resto lo llevamos en remoto. Con empresas de otros puntos de Aragón y de España trabajamos igual.',
+          'Si estás comparando propuestas, aquí tienes <a href="/articulos/elegir-empresa-de-diseno-web/">qué preguntar antes de elegir empresa de diseño web</a>, también a nosotros.',
+        ],
+      },
+    ],
     faqs: [
-      { question: '¿Cuánto cuesta una web para una empresa?', answer: `Depende del número de páginas, de las funcionalidades y de quién prepara los contenidos. ${PROPUESTA}` },
-      { question: '¿La web será mía?', answer: 'Sí. El dominio, el alojamiento y los accesos están a tu nombre desde el primer día. Te recomendamos dónde y cómo contratarlos.' },
-      { question: '¿La web incluye SEO?', answer: 'Toda web sale con la base técnica de SEO: velocidad, estructura, títulos y datos estructurados. El posicionamiento continuo es un servicio aparte, el de SEO y GEO.' },
-      { question: '¿Os encargáis del mantenimiento?', answer: 'Solo si lo pides. Muchas empresas prefieren gestionar la web ellas mismas una vez entregada. Si quieres que nos ocupemos de las actualizaciones y los cambios, va como servicio mensual.' },
+      { question: '¿Cuánto cuesta una web para una empresa?', answer: `Depende del número de páginas, de lo que tenga que hacer la web y de quién prepare los textos y las fotos. Una landing para una campaña no lleva el mismo trabajo que una tienda con pagos y envíos. ${PROPUESTA}` },
+      { question: '¿La web será mía?', answer: 'Sí. El dominio, el alojamiento y los accesos están a tu nombre desde el primer día, y te recomendamos dónde y cómo contratarlos. Si más adelante quieres trabajar con otro proveedor, le das los accesos y sigue él, sin tener que pedirnos nada.' },
+      { question: '¿La web incluye SEO?', answer: 'Incluye la base técnica, que es velocidad, estructura, títulos y datos estructurados. Con eso Google puede leerla y entender de qué va cada página. Competir por las búsquedas de tu sector pide contenidos y seguimiento todos los meses, y eso va en un servicio aparte, el de SEO y GEO.' },
+      { question: '¿Os encargáis del mantenimiento?', answer: 'Solo si nos lo pides. En ese caso nos ocupamos de las actualizaciones, la seguridad y los cambios como servicio mensual, sin permanencia. Si prefieres llevar la web por tu cuenta, te la entregamos con todos los accesos y no pagas ninguna cuota de mantenimiento.' },
     ],
   },
   {
