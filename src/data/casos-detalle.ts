@@ -147,22 +147,24 @@ export const DETALLES: Record<string, DetalleCaso> = {
   'redes-tienda-novias': {
     empresa: 'Boutique de Zaragoza que viste a novias, madrinas e invitadas. Contamos el trabajo sin dar su nombre.',
     cifras: [
+      { valor: '+10.000', etiqueta: 'seguidores en Instagram, desde unos 4.000' },
       { valor: '8', etiqueta: 'meses de contenido, de enero a agosto de 2025' },
       { valor: '2', etiqueta: 'publicaciones por semana en el plan, una de ellas en vídeo' },
-      { valor: '1', etiqueta: 'rodaje al mes previsto en la tienda' },
     ],
     reto: [
-      'A la boutique la seguían en Instagram sobre todo mujeres de 35 a 65 años. Queríamos llegar también a las que rondan los veinte y los treinta, que son quienes empiezan a tener bodas en la agenda.',
-      'La cuenta publicaba una foto fija cada dos o tres días. Se veía el vestido y muy poco de la tienda, de los arreglos o de quien atiende.',
+      'La boutique quería un perfil más cuidado y con más alcance. Tenía unos 4.000 seguidores, sobre todo mujeres de 35 a 65 años, y también queríamos llegar a las más jóvenes, que empiezan a tener bodas en la agenda.',
+      'La cuenta publicaba una foto fija cada dos o tres días. Se veía el vestido y muy poco de quien atiende. Lo que más costaba era ponerse delante de la cámara.',
     ],
     fases: [
       { titulo: 'De qué hablar', texto: 'La estrategia fijó <strong>cuatro temas</strong>, que eran consejos para vestir en una boda, tendencias, charlas de moda y novias de la casa. Las historias quedaron para el día a día de la tienda y las clientas.' },
-      { titulo: 'Las dudas de la clienta', texto: 'Muchas publicaciones respondían a una duda de quien va a una boda. Si se pueden llevar zapatos planos a una boda, qué se pone una madre de comunión o cómo abrigarse en una boda de invierno.' },
-      { titulo: 'Rodar en la tienda', texto: 'Grabábamos allí mismo. El plan contaba con una sesión de dos horas al mes, y cada pieza se preparaba con su texto y su fecha de publicación.' },
+      { titulo: 'Ideas para cada tipo de boda', texto: 'Dimos ideas de vestidos para <strong>bodas de día o de noche, en el campo o en la ciudad</strong>. También respondimos a dudas concretas, como si se pueden llevar zapatos planos o cómo abrigarse en una boda de invierno.' },
+      { titulo: 'Las trabajadoras, en cámara', texto: 'Las ideas las poníamos nosotros y grabábamos en la propia tienda. El plan contaba con una sesión de dos horas al mes. Lo que más gustó fue la cercanía de las trabajadoras en los vídeos.' },
       { titulo: 'Un calendario pegado a la temporada', texto: 'En enero tocaban madrinas y zapatos personalizados. En primavera, bolsos, bautizos y comuniones. En junio y julio, novias e invitadas de verano. Es la forma de trabajar que seguimos en <a href="/servicios/redes-sociales/">redes sociales y contenido</a>.' },
     ],
-    resultado: 'Preparamos el contenido de la boutique de enero a agosto de 2025, con al menos dos rodajes en la tienda entre abril y julio. No publicamos aquí cifras de la cuenta.',
+    resultado: 'La cuenta pasó de unos 4.000 seguidores a más de 10.000. El salto llegó con varios vídeos virales de inspiración, con vestidos de invitada para este tipo de eventos. A la tienda llegaban clientas que venían de Instagram, sobre todo cuando se daban ideas para distintos tipos de boda.',
     faqs: [
+      { question: '¿Cómo conseguir más seguidores en el Instagram de una tienda de moda?', answer: 'Con vídeos que den ideas para una ocasión concreta. En esta boutique, el paso de unos 4.000 a más de 10.000 seguidores llegó con vídeos de inspiración para invitadas. Ver en ellos a las trabajadoras también gustaba mucho.' },
+      { question: '¿Instagram lleva clientas a una tienda física?', answer: 'En este caso sí. Había clientas que llegaban diciendo que venían de Instagram, y pasaba más cuando se publicaban ideas para bodas de día, de noche, de campo o de ciudad.' },
       { question: '¿Qué puede publicar una tienda de novias en Instagram?', answer: 'Lo que la clienta pregunta antes de comprar. En este caso hablamos de los tipos de madrina, los zapatos personalizados, los complementos y qué ponerse según la época del año. La tienda y quien atiende también dan motivos para pedir cita.' },
       { question: '¿Cuántas veces por semana debe publicar una tienda de moda?', answer: 'Las que pueda mantener con buena calidad. Para esta boutique planteamos dos publicaciones por semana, con un reel como mínimo, y las historias aparte.' },
       { question: '¿Hace falta un estudio para grabar el contenido de una tienda?', answer: 'No. Con esta boutique grabábamos en la propia tienda, con sesiones pensadas para dos horas. Así se reconoce el sitio al que luego va la clienta.' },
