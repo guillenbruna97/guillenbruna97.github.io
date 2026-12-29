@@ -177,6 +177,7 @@ export const DETALLES: Record<string, DetalleCaso> = {
       { valor: '4', etiqueta: 'canales, Instagram, Facebook, LinkedIn y la web' },
     ],
     reto: [
+      'Las tres querían que se reconociera su marca y dar confianza a sus clientes.',
       'Quien sigue a estas empresas sabe de campo. Un agricultor nota enseguida cuándo un texto lo ha escrito alguien que no ha pisado una finca, y nosotros veníamos del marketing.',
       'El conocimiento lo tenían sus técnicos. Había que sacarlo cada semana, darle forma de publicación y no cambiarle el sentido por el camino.',
     ],
@@ -186,11 +187,12 @@ export const DETALLES: Record<string, DetalleCaso> = {
       { titulo: 'Un texto para cada canal', texto: 'La misma noticia se escribía de una forma para Instagram y Facebook y de otra para LinkedIn, donde están los proveedores y los profesionales. Algunos temas iban también a la web.' },
       { titulo: 'LinkedIn y correo', texto: 'El trabajo incluyó dos sesiones sobre LinkedIn para el equipo de la empresa y un correo de campaña sobre el almendro.' },
     ],
-    resultado: 'Las empresas tuvieron contenido propio semana a semana, escrito a partir de lo que contaban sus técnicos. No damos sus nombres ni cifras de sus cuentas.',
+    resultado: 'Lo que mejor funcionó fue la constancia. Publicar semana a semana, con lo que contaban sus técnicos, reforzó el posicionamiento de las marcas entre sus clientes. No damos sus nombres ni cifras de sus cuentas.',
     faqs: [
+      { question: '¿Para qué le sirven las redes sociales a una empresa agraria?', answer: 'Para que se reconozca la marca y el cliente se fíe de ella. Era lo que buscaban estas tres empresas, y lo que más ayudó fue publicar con constancia durante meses.' },
       { question: '¿Qué puede publicar en redes una empresa del sector agrario?', answer: 'Lo que está pasando en el campo esa semana. Qué variedad está lista, qué plaga vigilar, cómo ha ido un ensayo o en qué feria va a estar. Son temas que el cliente ya tiene en la cabeza y que la empresa conoce de primera mano.' },
       { question: '¿Quién escribe el contenido técnico de una empresa agraria?', answer: 'Lo mejor es repartirlo. El técnico pone el dato y las fotos, y quien lleva las redes lo escribe y lo adapta a cada canal. En este caso cada tema tenía un responsable dentro de la empresa.' },
-      { question: '¿Sirve LinkedIn para una empresa agraria?', answer: 'Sirve para llegar a proveedores, distribuidores y técnicos. Por eso escribíamos un texto propio para LinkedIn y dimos dos sesiones al equipo para que usara la red con sus propios contactos.' },
+      { question: '¿Sirve LinkedIn para una empresa agraria?', answer: 'Puede servir para llegar a proveedores, distribuidores y técnicos. En este caso escribíamos un texto propio para LinkedIn y dimos dos sesiones al equipo para que usara la red con sus propios contactos.' },
     ],
   },
   integra: {
