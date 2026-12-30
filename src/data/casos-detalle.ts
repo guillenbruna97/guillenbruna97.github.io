@@ -1,5 +1,7 @@
 import zebraSisImage from '../assets/casos/zebra-sis.jpg';
 import zebraWebImage from '../assets/casos/zebra-web.jpg';
+import integraAntes from '../assets/casos/integra-antes.png';
+import integraDespues from '../assets/casos/integra-despues.png';
 import brocoIg1 from '../assets/casos/broco-ig-1.jpg';
 import brocoIg2 from '../assets/casos/broco-ig-2.jpg';
 import brocoIg3 from '../assets/casos/broco-ig-3.jpg';
@@ -48,6 +50,12 @@ export interface DetalleCaso {
   resultado: string;
   comparativas?: Comparativa[];
   destacado?: Destacado;
+  /** Texto accesible y pie del recorrido en vídeo (`video` en casos.ts). */
+  videoAlt?: string;
+  videoPie?: string;
+  antesDespues?: { antes: ImageMetadata; despues: ImageMetadata; antesAlt: string; despuesAlt: string; texto: string };
+  /** Se pintan con FaqList, que añade el FAQPage. */
+  faqs?: { question: string; answer: string }[];
 }
 
 export const DETALLES: Record<string, DetalleCaso> = {
@@ -77,22 +85,132 @@ export const DETALLES: Record<string, DetalleCaso> = {
       imagenAlt: 'Equipo de Zebra AI Transformation Company en el Spain Innovation Summit',
     },
   },
+  'web-integra': {
+    empresa: 'Consultora que acompaña a empresas familiares en decisiones como el relevo, la venta o la entrada de un socio.',
+    logo: '/logos/integra.png',
+    web: 'https://www.integracg.es/',
+    cifras: [
+      { valor: '4', etiqueta: 'áreas de servicio para un solo cliente, la empresa familiar' },
+      { valor: '6', etiqueta: 'preguntas para recomendar por dónde empezar' },
+      { valor: '14', etiqueta: 'autodiagnósticos, uno por servicio' },
+    ],
+    videoAlt: 'Recorrido por la web de Integra. Se ven la portada, los servicios, las referencias, el blog y el recomendador, que acaba proponiendo un plan de sucesión.',
+    videoPie: 'De la portada al recomendador, que hace seis preguntas y propone un servicio.',
+    reto: [
+      'La web anterior, que también hizo Guillén, abría con «Consultoría corporativa y de marketing». Integra se ha ido centrando en la empresa familiar y aquella portada ya no la explicaba.',
+      'Quien busca a Integra suele ser el dueño de una empresa con algo encima de la mesa. Un relevo sin decidir, un inversor que ha llamado, un socio que quiere salir. Muchas veces no sabe qué servicio necesita, y la web tenía que ayudarle a averiguarlo antes de pedir una primera reunión.',
+    ],
+    fases: [
+      { titulo: 'Un cliente objetivo claro', texto: 'Retiramos los servicios de marketing y diseño y ordenamos el resto en cuatro áreas. La portada recoge <strong>siete situaciones</strong> que llevan a un empresario a pedir la primera reunión, contadas en primera persona, y cada una enlaza con el servicio que la resuelve.' },
+      { titulo: 'SEO, GEO y AEO en cada página', texto: 'Cada servicio tiene su página y responde a lo que pregunta un propietario, por ejemplo cuándo hay que empezar a preparar el relevo. Está escrita para quien busca en Google (SEO), para los asistentes de IA que citan fuentes (GEO) y para los buscadores que contestan directamente (AEO). También reescribimos artículos que el blog ya tenía. Es el mismo trabajo que hacemos en <a href="/servicios/seo-geo/">posicionamiento SEO y GEO</a>.' },
+      { titulo: 'Contactos que llegan con contexto', texto: 'El recomendador orienta al visitante hacia un servicio y los autodiagnósticos le dan una puntuación al momento. Quien quiere hablar deja sus datos, y a Integra le llegan con las respuestas. En el recomendador, eso incluye el <strong>tamaño de la empresa y el plazo</strong> que maneja.' },
+      { titulo: 'Medición', texto: 'La analítica registra cuántas personas empiezan, terminan y envían cada cuestionario, siempre que acepten las cookies. Con esos datos decidiremos qué preguntas y qué páginas cambiar.' },
+    ],
+    antesDespues: {
+      antes: integraAntes,
+      despues: integraDespues,
+      antesAlt: 'Página de servicios de la web anterior de Integra, con siete servicios corporativos en tarjetas',
+      despuesAlt: 'Página de servicios de la web nueva de Integra, ordenada por áreas con la descripción de cada servicio',
+      texto: 'La página de servicios. Antes había que entrar en cada tarjeta para entenderla. Ahora cada área enseña sus servicios y para qué sirven.',
+    },
+    resultado: 'La web está publicada desde octubre de 2026 y seguimos trabajando en ella con Integra. La medición empezó en diciembre, así que todavía no damos cifras de contactos.',
+    faqs: [
+      { question: '¿Cómo se adapta una web al cliente objetivo?', answer: 'Se parte de las situaciones en las que ese cliente busca ayuda y se ordena la web alrededor de ellas. En la de Integra son siete, desde un inversor que llama de improviso hasta un socio que quiere salir, y cada una lleva a su servicio. Lo que ese cliente no viene a buscar se retira, como hicimos con marketing y diseño.' },
+      { question: '¿Qué es un recomendador de servicios en una web?', answer: 'Es un cuestionario corto que le dice al visitante por qué servicio empezar según lo que contesta. El de Integra tiene seis preguntas, entre ellas qué le preocupa, cuánto factura la empresa y para cuándo quiere resolverlo. Si la persona deja sus datos, la consultora recibe también las respuestas y prepara mejor la llamada.' },
+      { question: '¿Se puede rehacer una web sin perder el posicionamiento?', answer: 'El riesgo baja mucho si se conservan las direcciones de las páginas y las que cambian se redirigen a su equivalente. En la web de Integra mantuvimos las direcciones que ya conocía Google y pusimos una redirección permanente en las que cambiaron. Después revisamos en Search Console cómo las estaba procesando.' },
+    ],
+  },
+  'meta-ads-tienda-joyeria': {
+    empresa: 'Marca de joyería personalizable que vende por internet. Contamos el trabajo sin dar su nombre.',
+    cifras: [
+      { valor: '3', etiqueta: 'calendarios de promoción, para diciembre, enero y abril' },
+      { valor: 'De 9 a 4', etiqueta: 'entradas en el menú de la tienda, según nuestra propuesta' },
+    ],
+    reto: [
+      'La marca quería vender más. Ya había hecho anuncios, pero no entendía bien cómo se segmentaban ni en qué se iba el dinero.',
+      'Empezamos en diciembre, con la Navidad encima y las rebajas justo después. El producto son collares que cada persona monta a su gusto, y eso se explica mucho mejor en un vídeo que en una ficha.',
+    ],
+    fases: [
+      { titulo: 'Primero, el plan', texto: 'Separamos lo que se iba a gastar en anuncios de lo que costaba gestionarlos, para que la marca supiera siempre en qué invertía. Las campañas de <strong>interacción</strong> irían todos los meses. Las de <strong>contactos</strong> se guardaban para rebajas, Black Friday, Navidad o San Valentín.' },
+      { titulo: 'A quién enseñar el anuncio', texto: 'La <strong>segmentación en Meta Ads</strong> era lo que más se le resistía a la marca. La trabajamos para que los anuncios llegaran a quien ya tenía interés en este tipo de joyería.' },
+      { titulo: 'Los vídeos del propio perfil', texto: 'Los vídeos orgánicos fueron lo que mejor funcionó, y el presupuesto se fue a los reels, donde mejor se ve el producto. En enero, casi dos tercios los llevó el de rebajas y el resto, uno de un collar.' },
+      { titulo: 'La tienda a la que llega el anuncio', texto: 'El menú tenía nueve categorías sueltas. Propusimos dejarlas en cuatro, con la personalización en su propio apartado, y añadir una página que contara quién está detrás de la marca. Es lo que revisamos también cuando llevamos la <a href="/servicios/publicidad-online/">publicidad online</a> de una empresa.' },
+    ],
+    resultado: 'Subieron el tráfico de la tienda y la conversión, porque los anuncios llegaban a gente interesada. La marca se acercó mucho más a su cliente ideal y empezó a leer sus propios números, como el coste por clic (CPC) y el retorno de la inversión (ROI). Las cifras exactas no las publicamos.',
+    faqs: [
+      { question: '¿Cómo hacer la segmentación en Meta Ads para un ecommerce?', answer: 'Empieza por quien ya compra en tu tienda. Mira qué tienen en común esas personas y dirige los anuncios a gente parecida, antes de abrirlos a más público. En esta tienda de joyería, el tráfico y la conversión subieron cuando los anuncios empezaron a llegar a personas con interés en el producto.' },
+      { question: '¿Por qué mis anuncios de Meta Ads no traen ventas?', answer: 'Suele fallar una de estas dos cosas. O el anuncio llega a gente que no tiene interés en lo que vendes, o la tienda no le ayuda a decidirse cuando entra. En este caso trabajamos las dos, la segmentación y el menú. Antes de subir el presupuesto, mira cuánto te cuesta cada clic y qué ventas deja.' },
+      { question: '¿Qué conviene anunciar en Meta Ads con poco presupuesto?', answer: 'Pocas piezas, y mejor si son vídeos de tu perfil que ya han gustado. Con esta tienda elegimos dos reels en enero y otros dos en abril. Si repartes el mismo dinero entre diez publicaciones, a cada una le queda muy poco para llegar a alguien.' },
+      { question: '¿Cuándo usar una campaña de interacción en Meta Ads y cuándo una de ventas?', answer: 'La de interacción sirve todo el año, porque ayuda a que más gente conozca la marca. La de ventas funciona mejor cuando la persona tiene un motivo para decidirse, como las rebajas o un regalo de Navidad. Con esta tienda planteamos la primera cada mes y reservamos las de contactos para esas fechas.' },
+    ],
+  },
+  'redes-tienda-novias': {
+    empresa: 'Boutique de Zaragoza que viste a novias, madrinas e invitadas. Contamos el trabajo sin dar su nombre.',
+    cifras: [
+      { valor: '+10.000', etiqueta: 'seguidores en Instagram, desde unos 4.000' },
+      { valor: '8', etiqueta: 'meses de contenido, de enero a agosto de 2025' },
+      { valor: '2', etiqueta: 'publicaciones por semana en el plan, una de ellas en vídeo' },
+    ],
+    reto: [
+      'La boutique quería un Instagram más cuidado y que llegara a más gente. Tenía unos 4.000 seguidores, sobre todo mujeres de 35 a 65 años. Nosotros queríamos llegar también a las más jóvenes, que empiezan a tener bodas en la agenda.',
+      'Hasta entonces se publicaba una foto fija cada dos o tres días. Salía el vestido, pero casi nunca quien te atiende al entrar. Y ponerse delante de la cámara era justo lo que más les costaba.',
+    ],
+    fases: [
+      { titulo: 'De qué hablar', texto: 'Elegimos <strong>cuatro temas</strong>. Consejos para vestir en una boda, tendencias, charlas de moda y novias de la casa. El día a día de la tienda se quedó para las historias.' },
+      { titulo: 'Ideas para cada tipo de boda', texto: 'Una invitada no se viste igual para una boda <strong>de día que de noche, en el campo que en la ciudad</strong>. De ahí salieron muchos vídeos. También respondimos a dudas muy concretas, como si se puede ir con zapato plano o cómo abrigarse en una boda de invierno.' },
+      { titulo: 'Las trabajadoras, en cámara', texto: 'Las ideas corrían por nuestra cuenta y se grababa en la propia tienda, con una sesión de dos horas al mes en el plan. Su cercanía fue lo que más gustó.' },
+      { titulo: 'Cada tema en su temporada', texto: 'Enero era para madrinas y zapatos personalizados. En primavera tocaban bolsos, bautizos y comuniones, y en junio y julio, novias e invitadas de verano. Así preparamos los calendarios de <a href="/servicios/redes-sociales/">redes sociales y contenido</a>.' },
+    ],
+    resultado: 'La cuenta pasó de unos 4.000 seguidores a más de 10.000. El salto llegó con varios vídeos virales que daban ideas de vestidos de invitada. También se notó en la tienda, donde entraban clientas que venían de Instagram, sobre todo después de publicar ideas para distintos tipos de boda.',
+    faqs: [
+      { question: '¿Cómo conseguir más seguidores en Instagram para una tienda de ropa?', answer: 'Con vídeos que den ideas para una ocasión concreta. Esta boutique pasó de unos 4.000 a más de 10.000 seguidores, y el salto llegó con vídeos virales de vestidos de invitada. También gustaba mucho ver a las trabajadoras. Antes se publicaba solo la foto del vestido cada dos o tres días.' },
+      { question: '¿Qué ideas de contenido funcionan en Instagram para una tienda de ropa?', answer: 'Las que responden a lo que la clienta se pregunta antes de comprar. En esta boutique fueron los vestidos según el tipo de boda, los zapatos planos, los tipos de madrina o cómo abrigarse en invierno. Con cada pregunta se puede preparar un vídeo, y la temporada te dice cuál toca publicar.' },
+      { question: '¿Cuántas veces hay que publicar en Instagram a la semana?', answer: 'Las que puedas mantener sin bajar la calidad. Para esta boutique planteamos dos publicaciones por semana, una de ellas en vídeo como mínimo, y las historias aparte para el día a día. Es mejor sostener ese ritmo varios meses que publicar a diario tres semanas y parar.' },
+      { question: '¿Instagram lleva clientas a una tienda física?', answer: 'En este caso, sí. Entraban clientas diciendo que venían de Instagram, y pasaba más cuando se publicaban ideas para bodas de día, de noche, de campo o de ciudad. No tenemos un recuento exacto, así que si te interesa medirlo, pregunta en el mostrador cómo te han conocido y apúntalo.' },
+      { question: '¿Cómo grabar vídeos en una tienda si cuesta ponerse delante de la cámara?', answer: 'Lleva las ideas preparadas y graba en un sitio conocido. A estas trabajadoras les costaba, así que las ideas las poníamos nosotros y se grababa en su propia tienda, en sesiones pensadas para dos horas. Al final, lo que más gustó a los seguidores fue su cercanía.' },
+    ],
+  },
+  'redes-sector-agrario': {
+    empresa: 'Una empresa de suministros para agricultura y ganadería y dos viveros. Contamos el trabajo sin dar sus nombres.',
+    cifras: [
+      { valor: 'Más de 35', etiqueta: 'semanas de contenido preparadas desde mayo de 2022' },
+      { valor: '4', etiqueta: 'canales (Instagram, Facebook, LinkedIn y la web)' },
+    ],
+    reto: [
+      'Las tres empresas buscaban lo mismo, que se reconociera su marca y que sus clientes confiaran en ella.',
+      'Un agricultor nota enseguida cuándo un texto lo ha escrito alguien que no ha pisado una finca, y nosotros veníamos del marketing. Quienes sabían eran sus técnicos. Había que sacarles esa información cada semana y publicarla sin cambiarle el sentido.',
+    ],
+    fases: [
+      { titulo: 'Un responsable por tema', texto: 'En la empresa de suministros, cada área tenía a alguien que nos pasaba la información y las fotos. Uno llevaba sanidad animal, otro semillas y otro cerramientos para granjas. Nosotros lo escribíamos para que se entendiera, con el dato técnico intacto.' },
+      { titulo: 'El calendario lo marca el campo', texto: 'En el vivero se hablaba de lo que tocaba. <strong>Almendro y paraguayo en junio, albaricoque en julio, injertos y reservas en agosto</strong>. Después venían los portainjertos y las ferias de otoño.' },
+      { titulo: 'Un texto para cada canal', texto: 'La misma noticia se escribía de una forma para Instagram y Facebook y de otra para LinkedIn, donde están los proveedores y los profesionales. Algunas iban también a la web. Es como trabajamos las <a href="/servicios/redes-sociales/">redes sociales</a> de una empresa.' },
+      { titulo: 'LinkedIn para el equipo', texto: 'Dimos dos sesiones sobre LinkedIn al equipo de la empresa de suministros. Para el almendro preparamos además un correo de campaña.' },
+    ],
+    resultado: 'Lo que mejor funcionó fue la constancia. Publicar semana tras semana lo que contaban sus técnicos reforzó el posicionamiento de cada marca. No damos nombres ni cifras de las cuentas.',
+    faqs: [
+      { question: '¿Cómo hacer marketing agrícola en redes sociales?', answer: 'Publicando con constancia lo que saben tus técnicos. En este trabajo, cada tema tenía un responsable dentro de la empresa que nos pasaba la información y las fotos, y nosotros la escribíamos para cada red. El calendario lo ponía el campo, con el almendro en junio o los injertos en agosto. Fueron más de 35 semanas de contenido.' },
+      { question: '¿Para qué le sirven las redes sociales a una empresa agraria?', answer: 'Para que se reconozca la marca y el cliente confíe en ella. Era lo que buscaban estas tres empresas. Quien compra planta, semilla o material para una granja quiere saber con quién trata, y ver cada semana a un equipo que conoce su oficio ayuda a dar esa confianza.' },
+      { question: '¿Qué puede publicar en redes una empresa del sector agrario?', answer: 'Lo que está pasando en el campo esa semana. En el vivero eran las variedades de cada mes, las reservas y las ferias. En la empresa de suministros, sanidad animal, semillas y cerramientos. Son temas que el cliente ya tiene en la cabeza y que la empresa conoce de primera mano.' },
+      { question: '¿Quién escribe el contenido técnico de una empresa agraria?', answer: 'Entre dos. El técnico pone el dato y las fotos, y quien lleva las redes lo escribe y lo adapta a cada canal. Conviene que cada tema tenga un responsable dentro de la empresa, porque así la información llega todas las semanas y hay alguien que revisa que esté bien contada.' },
+      { question: '¿Sirve LinkedIn para una empresa agraria?', answer: 'Puede servir para tratar con proveedores, distribuidores y técnicos. En este caso escribíamos un texto propio para LinkedIn, distinto del de Instagram, y dimos al equipo dos sesiones sobre cómo usar la red. No tenemos el dato de qué red dio más resultado, así que tómalo como una opción que probar.' },
+    ],
+  },
   integra: {
     empresa: 'Consultora de dirección estratégica y gestión empresarial para pymes, empresas familiares y empresas medianas.',
     logo: '/logos/integra.png',
     web: 'https://www.integracg.es/',
     cifras: [
       { valor: '4-5', etiqueta: 'empresas cliente atendidas con la nueva línea' },
-      { valor: '1', etiqueta: 'línea de servicios digitales que sigue en su catálogo' },
+      { valor: '1', etiqueta: 'línea de servicios digitales creada desde cero' },
     ],
     reto: [
-      'Integra quería añadir a su propuesta de valor una línea de servicios de comunicación digital, más allá de la consultoría gerencial tradicional. Mi incorporación tenía ese objetivo: desarrollarla y ponerla en marcha.',
+      'Integra quería añadir a su propuesta de valor una línea de servicios de comunicación digital, más allá de la consultoría gerencial tradicional. Me encargaron desarrollarla y ponerla en marcha.',
     ],
     fases: [
       { titulo: 'Presencia digital propia', texto: 'El primer paso fue construir la presencia digital de Integra desde cero, con su web corporativa como punto de partida, para que la consultora tuviera credibilidad digital antes de ofrecérsela a sus clientes.' },
       { titulo: 'Servicio a sus clientes', texto: 'A partir de ahí trabajé directamente con <strong>4-5 empresas cliente</strong> de Integra, con estrategia digital, planificación de comunicación, consultoría y gestión de redes sociales. Cada cliente tenía un punto de partida distinto, lo que requería un diagnóstico individualizado antes de cualquier ejecución.' },
     ],
-    resultado: 'La línea de servicios digitales no fue un proyecto temporal: hoy forma parte permanente de la propuesta de valor de Integra, con planes de comunicación, social media y relaciones públicas en su catálogo oficial. Lo más valioso fue trabajar en consultoría pura, donde el cliente es una dirección general que toma decisiones con impacto real y el consultor tiene que ganarse la confianza antes de que se escuche cualquier recomendación.',
+    resultado: 'La línea de servicios digitales entró en el catálogo de Integra, con planes de comunicación, social media y relaciones públicas. En 2026 la consultora retiró esos servicios de su catálogo al renovar <a href="/trabajo/web-integra/">su web nueva</a>. Lo más valioso fue trabajar en consultoría pura, donde el cliente es una dirección general que toma decisiones con impacto real y el consultor tiene que ganarse la confianza antes de que se escuche cualquier recomendación.',
   },
   broco: {
     logo: '/logos/broco.png',

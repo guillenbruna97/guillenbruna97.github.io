@@ -22,7 +22,8 @@ interface Props { area: Area; lang: Lang }
 const { area, lang } = Astro.props;
 const en = lang === 'en';
 const ir = (ruta: string) => enlace(lang, ruta);
-const casosArea = (en ? casosForAreaEn : casosForArea)(area.slug);
+// Primero los proyectos de clientes, después la trayectoria.
+const casosArea = [...(en ? casosForAreaEn : casosForArea)(area.slug)].sort((a, b) => Number(!!b.proyecto) - Number(!!a.proyecto));
 const otras = (en ? AREAS_EN : AREAS).filter((a) => a.slug !== area.slug);
 const T = en ? {
   llamada: 'Book a 15-minute call', verCasos: 'See cases', queHacemos: 'What we do', verServicio: 'See the service',
@@ -126,6 +127,15 @@ const breadcrumbLd = {
     <p class="ar-texto">{area.paraQuien}</p>
   </section>
 
+  {area.bloques?.map((b) => (
+    <section class="ar-bloque ar-dos">
+      <h2>{b.titulo}</h2>
+      <div class="ar-parrafos">
+        {b.parrafos.map((p) => <p set:html={p} />)}
+      </div>
+    </section>
+  ))}
+
   <section class="ar-bloque ar-dos">
     <h2>{T.comoTrabajamos}</h2>
     <div>
@@ -143,7 +153,7 @@ const breadcrumbLd = {
 
   {casosArea.length > 0 && (
     <div id="casos">
-      <CasosTabs casos={casosArea} titulo={casosArea.length > 1 ? T.casos : T.unCaso} />
+      <CasosTabs conVideo={area.slug === 'diseno-web'} casos={casosArea} titulo={casosArea.length > 1 ? T.casos : T.unCaso} />
     </div>
   )}
 
@@ -191,6 +201,11 @@ const breadcrumbLd = {
   .ar-servicios p, .ar-pasos p, .ar-texto { font-size: 0.98rem; font-weight: 300; line-height: 1.7; color: rgba(0,0,0,0.65); margin: 0; max-width: 640px; }
   body.dark .ar-servicios p, body.dark .ar-pasos p, body.dark .ar-texto { color: rgba(232,232,232,0.65); }
   .ar-texto { font-size: 1.1rem; }
+  .ar-parrafos p { font-size: 1rem; font-weight: 300; line-height: 1.75; color: rgba(0,0,0,0.65); margin: 0 0 1rem; max-width: 640px; }
+  .ar-parrafos p:last-child { margin-bottom: 0; }
+  body.dark .ar-parrafos p { color: rgba(232,232,232,0.65); }
+  .ar-parrafos a { font-weight: 500; color: var(--blue); }
+  body.dark .ar-parrafos a { color: var(--blue-light); }
   .ar-enlace { font-weight: 500; color: var(--blue); }
   body.dark .ar-enlace { color: var(--blue-light); }
   .ar-pasos { counter-reset: paso; }

@@ -27,7 +27,7 @@ export const FICHA_EN: Record<string, string> = {
   posicionamiento: 'brand-positioning',
   'mentoria-comunicacion': 'media-training',
 };
-export const CASOS_EN = ['zebra-ventures', 'integra', 'broco', 'muebles-rey', 'muebles-tuco', 'slm'];
+export const CASOS_EN = ['zebra-ventures', 'web-integra', 'meta-ads-tienda-joyeria', 'redes-tienda-novias', 'redes-sector-agrario', 'integra', 'broco', 'muebles-rey', 'muebles-tuco', 'slm'];
 
 export const RUTAS_EN: Record<string, string> = {
   '/': '/en/',

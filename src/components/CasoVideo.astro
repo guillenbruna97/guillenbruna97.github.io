@@ -1,0 +1,82 @@
+---
+// Recorrido por la web de un proyecto en un marco de navegador (2026-12-28).
+// Archivos en public/casos/: <base>.mp4 y .webp (16:10) y <base>-movil.mp4 y
+// .webp (vertical). Se descarga y arranca solo al llegar a él, se para al
+// salir de la pantalla y tiene botón de pausa (accesibilidad: dura más de 5 s).
+interface Props {
+  base: string;
+  dominio: string;
+  /** Qué se ve, para lectores de pantalla. */
+  descripcion: string;
+  pausar: string;
+  reproducir: string;
+  /** Siempre la versión apaisada, para huecos pequeños. */
+  compacto?: boolean;
+}
+const { base, dominio, descripcion, pausar, reproducir, compacto = false } = Astro.props;
+---
+<div class:list={['cv', { 'cv--compacto': compacto }]} data-cv data-base={`/casos/${base}`} data-pausar={pausar} data-reproducir={reproducir}>
+  <div class="cv-barra">
+    <span class="cv-puntos" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span class="cv-dominio">{dominio}</span>
+    <button type="button" class="cv-pausa" aria-label={pausar} hidden><svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M3 2h3.5v12H3zM9.5 2H13v12H9.5z" /></svg></button>
+  </div>
+  <div class="cv-pantalla">
+    <picture>
+      {!compacto && <source media="(max-width: 700px)" srcset={`/casos/${base}-movil.webp`} />}
+      <img src={`/casos/${base}.webp`} alt={descripcion} width="1440" height="900" loading={compacto ? 'lazy' : 'eager'} />
+    </picture>
+    <video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+  </div>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-cv]').forEach((root) => {
+    const v = root.querySelector('video')!;
+    const b = root.querySelector<HTMLButtonElement>('.cv-pausa')!;
+    const icono = b.querySelector('path')!;
+    const movil = !root.classList.contains('cv--compacto') && matchMedia('(max-width: 700px)').matches;
+    let parado = false;
+    let visible = false;
+    const pinta = () => {
+      icono.setAttribute('d', v.paused ? 'M4 2l10 6-10 6z' : 'M3 2h3.5v12H3zM9.5 2H13v12H9.5z');
+      b.setAttribute('aria-label', (v.paused ? root.dataset.reproducir : root.dataset.pausar)!);
+    };
+    const arranca = () => {
+      if (!visible || parado || document.hidden) return;
+      if (!v.src) v.src = `${root.dataset.base}${movil ? '-movil' : ''}.mp4`;
+      v.play().catch(() => {});
+    };
+    v.muted = true;
+    v.addEventListener('playing', () => { root.classList.add('cv--en-marcha'); });
+    v.addEventListener('play', pinta);
+    v.addEventListener('pause', pinta);
+    v.addEventListener('canplay', arranca);
+    b.hidden = false;
+    b.addEventListener('click', () => { parado = !v.paused; if (parado) v.pause(); else arranca(); });
+    document.addEventListener('visibilitychange', arranca);
+    new IntersectionObserver(([e]) => {
+      visible = e.isIntersecting;
+      if (visible) arranca(); else v.pause();
+    }, { threshold: 0.2 }).observe(root);
+  });
+</script>
+
+<style is:global>
+  .cv { border-radius: 14px; overflow: hidden; background: #0b1c36; box-shadow: 0 0 0 1px rgba(255,255,255,0.15), 0 40px 80px -30px rgba(0,26,66,0.6); }
+  .cv-barra { height: 42px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: 0 1rem; }
+  .cv-puntos { display: flex; gap: 7px; }
+  .cv-puntos i { width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,0.25); }
+  .cv-dominio { font-size: 0.78rem; color: rgba(255,255,255,0.85); background: rgba(255,255,255,0.08); border-radius: 7px; padding: 0.25rem 1.4rem; }
+  .cv-pausa { justify-self: end; display: grid; place-items: center; width: 34px; height: 34px; margin-right: -8px; background: none; border: 0; color: rgba(255,255,255,0.85); cursor: pointer; }
+  .cv-pausa[hidden] { display: none; }
+  .cv-pausa:focus-visible { outline: 2px solid var(--blue-light); }
+  .cv-pantalla { position: relative; aspect-ratio: 16 / 10; background: #1e3a2f; }
+  .cv-pantalla img, .cv-pantalla video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+  .cv-pantalla video { opacity: 0; transition: opacity 0.3s ease; }
+  .cv--en-marcha .cv-pantalla video { opacity: 1; }
+  @media (max-width: 700px) {
+    .cv:not(.cv--compacto) { max-width: 320px; margin-inline: auto; }
+    .cv:not(.cv--compacto) .cv-pantalla { aspect-ratio: 39 / 70; }
+  }
+</style>

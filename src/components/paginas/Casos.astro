@@ -26,17 +26,17 @@ const areas = en ? AREAS_EN : AREAS;
 const logo = (m: string) => (en ? `${m} logo` : `Logo de ${m}`);
 const T = en ? {
   seoTitle: `Real marketing case studies | ${SITE_NAME}`,
-  seoDescription: 'Guillén Bruna’s track record in brand strategy, social media, paid media, web and events: the companies he worked at, his role, the dates and what the team achieved.',
+  seoDescription: 'Clients and Guillén Bruna’s track record in brand strategy, social media, paid media, web and events. Each case says which kind it is, with the dates.',
   h1: 'Real cases, real results',
-  intro: 'The cases from my career before going out on my own: more than five years in marketing and brand, working inside retail, consulting and technology companies, plus a brand of my own. Each one is a role where I learned the trade, with my job title, the dates and what we achieved as a team. Today I put that experience at the service of other companies with GBT Consultoría.',
+  intro: 'More than five years in marketing and brand, working inside retail and technology companies on a brand of my own and on client projects. The cases are grouped by service, and each one says whether it was a job, my own brand or a client project, with the dates and what we did as a team.',
   banda: 'Cases', filtrar: 'Filter by area', todas: 'All', foto: (c: string) => `Photo of the ${c} case.`,
   testimonios: 'Clients and testimonials', testimoniosTexto: 'What the people we have worked with say.', en: 'at',
   contacto: 'Shall we talk<br>about your case?',
 } : {
   seoTitle: `Casos reales de marketing | ${SITE_NAME}`,
-  seoDescription: 'La trayectoria de Guillén Bruna en estrategia de marca, redes sociales, paid media, web y eventos: en qué empresas trabajó, con qué cargo, en qué fechas y qué consiguió el equipo.',
+  seoDescription: 'Clientes y trayectoria de Guillén Bruna en estrategia de marca, redes sociales, paid media, web y eventos. Cada caso indica de qué tipo es y sus fechas.',
   h1: 'Casos reales, resultados reales',
-  intro: 'Los casos de mi trayectoria antes de lanzarme por mi cuenta: más de cinco años en marketing y marca, dentro de empresas de retail, consultoría y tecnología, y una marca propia. Cada uno es una etapa en la que aprendí el oficio, con mi cargo, las fechas y lo que conseguimos en cada equipo. Hoy pongo esa experiencia al servicio de otras empresas con GBT Consultoría.',
+  intro: 'Más de cinco años en marketing y marca, dentro de empresas de retail y tecnología con una marca propia y en encargos de clientes. Los casos están ordenados por servicio y cada uno dice si fue un empleo, mi marca o el encargo de un cliente, con las fechas y lo que hicimos en equipo.',
   banda: 'Casos', filtrar: 'Filtrar por área', todas: 'Todas', foto: (c: string) => `Foto del caso de ${c}.`,
   testimonios: 'Clientes y testimonios', testimoniosTexto: 'Lo que dicen las personas con las que hemos trabajado.', en: 'en',
   contacto: '¿Hablamos<br>de tu caso?',
@@ -64,20 +64,20 @@ const C = en ? {
   ],
   cifrasTitulo: 'Some figures from these cases',
   detalleTitulo: 'All the cases, in detail',
-  detalleIntro: 'Each company’s challenge, what we did as a team and the result, with my job title and the dates.',
-  rol: 'Job title', periodo: 'Dates', hecho: 'What we did', resultado: 'Result', ver: 'See the full case',
+  detalleIntro: 'Each company’s challenge, what we did as a team and the result, with my job title or the type of project, and the dates.',
+  rol: 'Job title', relacion: 'Type', periodo: 'Dates', hecho: 'What we did', resultado: 'Result', ver: 'See the full case',
   detrasTitulo: 'What is behind each case',
   detras: [
-    { titulo: 'Jobs, not clients', texto: 'These are not GBT Consultoría projects. I worked at Integra, Grupo Rey Corporación and Zebra AI Transformation Company, and I founded Broco with two friends. Each role shows my job title and the dates.' },
+    { titulo: 'Jobs and projects, kept apart', texto: 'I worked as an employee at Grupo Rey Corporación and Zebra AI Transformation Company, and I founded Broco with two friends. The Integra website is a GBT Consultoría project. The jewellery shop and the bridal boutique were my own clients, and I worked with the agricultural companies through a consultancy. Each case says which it is.' },
     { titulo: 'Team results', texto: 'What was achieved in each company was teamwork. The figures are from the period I was there, approximate where indicated, and nothing is rounded up or added after the fact.' },
     { titulo: 'Now, on my own', texto: 'With what I learned in these companies I am going out on my own with GBT Consultoría: I lead each project and the specialists in the network carry it out.' },
   ],
   faqsTitulo: 'Frequently asked questions',
   faqs: [
-    { question: 'Are these GBT Consultoría projects?', answer: 'Not yet. For now they are cases from my career before going out on my own: I worked as an employee at Integra, Grupo Rey Corporación and Zebra AI Transformation Company, and I founded Broco. GBT Consultoría projects will be added here, clearly marked as such.' },
-    { question: 'What was your role in each company?', answer: 'Each page shows my exact job title and the dates: digital marketing specialist at Integra, digital marketing technician and community manager and later Head of Social Media at Grupo Rey Corporación, and head of marketing, growth, brand and communication at Zebra AI Transformation Company. At Broco I was one of the founders.' },
+    { question: 'Are these GBT Consultoría projects?', answer: 'The Integra Consultoría Gerencial website is. The jewellery shop and the bridal boutique were my own clients before I went out on my own full time. The agricultural companies and my first collaboration with Integra are earlier work. In the rest, I worked as an employee at Grupo Rey Corporación and Zebra AI Transformation Company, and I founded Broco. Each case says which it is.' },
+    { question: 'What was your role in each company?', answer: 'Each page shows my exact job title and the dates: digital marketing technician and community manager and later Head of Social Media at Grupo Rey Corporación, and head of marketing, growth, brand and communication at Zebra AI Transformation Company. At Broco I was one of the founders.' },
     { question: 'Are the figures real?', answer: 'Yes. They come from each company during the time I worked there, and are marked as approximate where they are. No figures are invented or projected.' },
-    { question: 'Which sectors do you have experience in?', answer: 'My career covers technology and AI (B2B), management consulting (B2B), fashion and eCommerce, and furniture retail. The network adds specialists with experience in other sectors, and the proposal explains who works on your project and why.' },
+    { question: 'Which sectors do you have experience in?', answer: 'My career covers technology and AI (B2B), management consulting (B2B), fashion and eCommerce, jewellery, bridal wear, agriculture and furniture retail. The network adds specialists with experience in other sectors, and the proposal explains who works on your project and why.' },
     { question: 'Do you work with companies outside Zaragoza?', answer: 'Yes. We are based in Zaragoza, Spain, and work remotely, travelling for the key moments. In my career I have worked with national brands and on a store opening in Castellón.' },
     { question: 'Can you do something similar for my company?', answer: 'After a 15-minute call we tell you whether we can help, and within 5 working days you get a proposal with the scope, the team, the timeline and a fixed price.' },
   ],
@@ -91,20 +91,20 @@ const C = en ? {
   ],
   cifrasTitulo: 'Algunas cifras de estos casos',
   detalleTitulo: 'Todos los casos, en detalle',
-  detalleIntro: 'El reto de cada empresa, qué hicimos en el equipo y qué resultado dio, con mi cargo y las fechas.',
-  rol: 'Cargo', periodo: 'Fechas', hecho: 'Qué hicimos', resultado: 'Resultado', ver: 'Ver el caso completo',
+  detalleIntro: 'El reto de cada empresa, qué hicimos en el equipo y qué resultado dio, con mi cargo o el tipo de encargo, y las fechas.',
+  rol: 'Cargo', relacion: 'Tipo', periodo: 'Fechas', hecho: 'Qué hicimos', resultado: 'Resultado', ver: 'Ver el caso completo',
   detrasTitulo: 'Qué hay detrás de cada caso',
   detras: [
-    { titulo: 'Empleos, no clientes', texto: 'No son proyectos de GBT Consultoría. Trabajé en Integra, en Grupo Rey Corporación y en Zebra AI Transformation Company, y fundé Broco con dos amigos. Cada etapa indica mi cargo y las fechas.' },
+    { titulo: 'Empleos y proyectos, por separado', texto: 'Trabajé como empleado en Grupo Rey Corporación y en Zebra AI Transformation Company, y fundé Broco con dos amigos. La web de Integra es un proyecto de GBT Consultoría. La tienda de joyería y la boutique de novias fueron clientes míos, y con las empresas agrarias trabajé a través de una consultora. Cada caso lo indica.' },
     { titulo: 'Resultados de equipo', texto: 'Lo que se consiguió en cada empresa fue trabajo de equipo. Las cifras son del tiempo en que estuve allí, aproximadas cuando así se indica, y no se redondean al alza ni se añaden después.' },
     { titulo: 'Ahora, por mi cuenta', texto: 'Con lo aprendido en estas empresas me lanzo por mi cuenta con GBT Consultoría: dirijo cada proyecto y lo ejecutan los especialistas de la red.' },
   ],
   faqsTitulo: 'Preguntas frecuentes',
   faqs: [
-    { question: '¿Son proyectos de GBT Consultoría?', answer: 'Todavía no. Por ahora son casos de mi trayectoria antes de lanzarme por mi cuenta: trabajé como empleado en Integra, en Grupo Rey Corporación y en Zebra AI Transformation Company, y fundé Broco. Los proyectos de GBT Consultoría se irán sumando aquí, indicados como tales.' },
-    { question: '¿Qué cargo tenías en cada empresa?', answer: 'En la página de cada etapa está el cargo literal y las fechas: especialista en marketing digital en Integra, técnico de marketing digital y community manager y después Head of Social Media en Grupo Rey Corporación, y responsable de marketing, growth, marca y comunicación en Zebra AI Transformation Company. En Broco fui uno de los fundadores.' },
+    { question: '¿Son proyectos de GBT Consultoría?', answer: 'La web de Integra Consultoría Gerencial, sí. La tienda de joyería y la boutique de novias fueron clientes míos antes de dedicarme solo a GBT. Las empresas agrarias y mi primera colaboración con Integra son trabajos anteriores. En el resto trabajé como empleado en Grupo Rey Corporación y en Zebra AI Transformation Company, y fundé Broco. Cada caso lo indica.' },
+    { question: '¿Qué cargo tenías en cada empresa?', answer: 'En la página de cada etapa está el cargo literal y las fechas: técnico de marketing digital y community manager y después Head of Social Media en Grupo Rey Corporación, y responsable de marketing, growth, marca y comunicación en Zebra AI Transformation Company. En Broco fui uno de los fundadores.' },
     { question: '¿Las cifras son reales?', answer: 'Sí. Salen de cada empresa durante el tiempo en que trabajé allí, y se marcan como aproximadas cuando lo son. No hay cifras inventadas ni proyectadas.' },
-    { question: '¿En qué sectores tenéis experiencia?', answer: 'Mi trayectoria abarca tecnología e IA (B2B), consultoría de dirección (B2B), moda y eCommerce, y retail de muebles. La red suma especialistas con experiencia en otros sectores, y en la propuesta te contamos quién trabaja en tu proyecto y por qué.' },
+    { question: '¿En qué sectores tenéis experiencia?', answer: 'Mi trayectoria abarca tecnología e IA (B2B), consultoría de dirección (B2B), moda y eCommerce, joyería, moda nupcial, sector agrario y retail de muebles. La red suma especialistas con experiencia en otros sectores, y en la propuesta te contamos quién trabaja en tu proyecto y por qué.' },
     { question: '¿Trabajáis con empresas de fuera de Zaragoza?', answer: 'Sí. Estamos en Zaragoza y trabajamos en remoto, con desplazamientos en los momentos clave. En mi trayectoria he trabajado con marcas de ámbito nacional y en una inauguración de tienda en Castellón.' },
     { question: '¿Podéis hacer algo parecido para mi empresa?', answer: 'Tras una llamada de 15 minutos te decimos si podemos ayudarte, y en 5 días laborables recibes una propuesta con el alcance, el equipo, los plazos y el precio cerrado.' },
   ],
@@ -115,6 +115,8 @@ const C = en ? {
 const TESTIMONIOS: { texto: string; nombre: string; cargo: string; empresa: string }[] = [];
 
 const areasConCasos = areas.filter((a) => lista.some((c) => c.areas.includes(a.slug)));
+// Listado en detalle agrupado por el servicio principal de cada caso (el primero de `areas`).
+const grupos = areas.map((area) => ({ area, casos: lista.filter((c) => c.areas[0] === area.slug) })).filter((g) => g.casos.length > 0);
 const nombreArea = (slug: string) => areas.find((a) => a.slug === slug)?.name ?? '';
 ---
 <BaseLayout
@@ -155,7 +157,7 @@ const nombreArea = (slug: string) => areas.find((a) => a.slug === slug)?.name ??
             <a href={enlace(lang, `/trabajo/${caso.slug}/`)}>
               <span class="tc-fondo">
                 {caso.image ? (
-                  <Image src={caso.image} alt="" width={600} format="webp" quality={55} loading="lazy" style={caso.imagePos ? `object-position: ${caso.imagePos};` : undefined} />
+                  <Image src={caso.image} alt="" width={600} format="webp" quality={55} loading="lazy" style={(caso.cardPos ?? caso.imagePos) ? `object-position: ${caso.cardPos ?? caso.imagePos};` : undefined} />
                 ) : (
                   <FotoPendiente ratio="3 / 4" texto={T.foto(caso.company)} />
                 )}
@@ -164,6 +166,7 @@ const nombreArea = (slug: string) => areas.find((a) => a.slug === slug)?.name ??
               <span class="tc-info">
                 <span class="tc-pill" data-nombre-inicial={nombreArea(caso.areas[0])}>{nombreArea(caso.areas[0])}</span>
                 <h2>{caso.company}</h2>
+                <span class="tc-relacion">{caso.relacion}</span>
                 <span class="tc-reto">{caso.reto}</span>
               </span>
             </a>
@@ -177,30 +180,36 @@ const nombreArea = (slug: string) => areas.find((a) => a.slug === slug)?.name ??
   <section class="tc-detalle" aria-labelledby="tc-detalle-titulo">
     <h2 id="tc-detalle-titulo">{C.detalleTitulo}</h2>
     <p class="tc-detalle-intro">{C.detalleIntro}</p>
-    <ol class="tc-filas">
-      {lista.map((caso) => {
-        const d = getDetalle(caso.slug);
-        return (
-          <li class="tc-fila">
-            <div class="tc-fila-quien">
-              {d?.logo ? <img src={d.logo} alt={logo(caso.company)} loading="lazy" /> : null}
-              <p class="tc-fila-empresa">{caso.company}</p>
-              <p class="tc-fila-sector">{caso.sector}</p>
-            </div>
-            <div class="tc-fila-que">
-              <h3><a href={ir(`/trabajo/${caso.slug}/`)}>{caso.reto}</a></h3>
-              <dl>
-                <div><dt>{C.rol}</dt><dd>{caso.role}</dd></div>
-                <div><dt>{C.periodo}</dt><dd>{caso.periodo}</dd></div>
-                <div><dt>{C.hecho}</dt><dd>{caso.capacidades}</dd></div>
-                <div><dt>{C.resultado}</dt><dd>{caso.cardHighlight}</dd></div>
-              </dl>
-            </div>
-            <a href={ir(`/trabajo/${caso.slug}/`)} class="tc-fila-ver">{C.ver}</a>
-          </li>
-        );
-      })}
-    </ol>
+    {grupos.map((g) => (
+      <div class="tc-grupo">
+        <h3><a href={ir(`/servicios/${g.area.slug}/`)}>{g.area.name}</a></h3>
+        <ol class="tc-filas">
+          {g.casos.map((caso) => {
+            const d = getDetalle(caso.slug);
+            return (
+              <li class="tc-fila">
+                <div class="tc-fila-quien">
+                  {d?.logo ? <img src={d.logo} alt={logo(caso.company)} loading="lazy" /> : null}
+                  <p class="tc-fila-empresa">{caso.company}</p>
+                  <p class="tc-fila-sector">{caso.sector}</p>
+                  <p class="tc-fila-sector">{caso.relacion}</p>
+                </div>
+                <div class="tc-fila-que">
+                  <h4><a href={ir(`/trabajo/${caso.slug}/`)}>{caso.reto}</a></h4>
+                  <dl>
+                    <div><dt>{caso.proyecto || caso.externo ? C.relacion : C.rol}</dt><dd>{caso.role}</dd></div>
+                    <div><dt>{C.periodo}</dt><dd>{caso.periodo}</dd></div>
+                    <div><dt>{C.hecho}</dt><dd>{caso.capacidades}</dd></div>
+                    <div><dt>{C.resultado}</dt><dd>{caso.cardHighlight}</dd></div>
+                  </dl>
+                </div>
+                <a href={ir(`/trabajo/${caso.slug}/`)} class="tc-fila-ver">{C.ver}</a>
+              </li>
+            );
+          })}
+        </ol>
+      </div>
+    ))}
   </section>
 
   <section class="tc-detras">
@@ -328,6 +337,11 @@ const nombreArea = (slug: string) => areas.find((a) => a.slug === slug)?.name ??
   .tc-detalle h2, .tc-detras h2, .tc-faqs h2 { font-size: clamp(1.8rem, 3.4vw, 2.7rem); margin: 0 0 1rem; }
   .tc-detalle-intro { font-size: 1rem; font-weight: 300; line-height: 1.7; color: rgba(0,0,0,0.65); max-width: 640px; margin: 0 0 2.4rem; }
   body.dark .tc-detalle-intro { color: rgba(232,232,232,0.65); }
+  .tc-grupo { margin-bottom: 3.5rem; }
+  .tc-grupo > h3 { font-size: 1.05rem; font-weight: 500; margin: 0 0 1.2rem; }
+  .tc-grupo > h3 a { color: var(--blue); text-decoration: none; }
+  .tc-grupo > h3 a:hover { text-decoration: underline; }
+  body.dark .tc-grupo > h3 a { color: var(--blue-light); }
   .tc-filas { list-style: none; margin: 0; padding: 0; }
   .tc-fila { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 2fr) auto; gap: 1.5rem 3rem; padding: 2.2rem 0; border-top: 1px solid rgba(0,0,0,0.1); align-items: start; }
   body.dark .tc-fila { border-top-color: rgba(255,255,255,0.1); }
@@ -336,10 +350,10 @@ const nombreArea = (slug: string) => areas.find((a) => a.slug === slug)?.name ??
   .tc-fila-empresa { font-weight: 500; font-size: 0.95rem; margin: 0; }
   .tc-fila-sector { font-size: 0.85rem; font-weight: 300; color: rgba(0,0,0,0.55); margin: 0.2rem 0 0; }
   body.dark .tc-fila-sector { color: rgba(232,232,232,0.55); }
-  .tc-fila-que h3 { font-size: clamp(1.2rem, 1.9vw, 1.5rem); line-height: 1.25; margin: 0 0 1.2rem; }
-  .tc-fila-que h3 a { color: inherit; text-decoration: none; }
-  .tc-fila-que h3 a:hover { color: var(--blue); }
-  body.dark .tc-fila-que h3 a:hover { color: var(--blue-light); }
+  .tc-fila-que h4 { font-size: clamp(1.2rem, 1.9vw, 1.5rem); line-height: 1.25; margin: 0 0 1.2rem; }
+  .tc-fila-que h4 a { color: inherit; text-decoration: none; }
+  .tc-fila-que h4 a:hover { color: var(--blue); }
+  body.dark .tc-fila-que h4 a:hover { color: var(--blue-light); }
   .tc-fila-que dl { margin: 0; display: grid; gap: 0.5rem; }
   .tc-fila-que dl div { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 1rem; font-size: 0.92rem; line-height: 1.55; }
   .tc-fila-que dt { color: rgba(0,0,0,0.5); }
@@ -394,6 +408,7 @@ const nombreArea = (slug: string) => areas.find((a) => a.slug === slug)?.name ??
   .tc-info { position: absolute; left: 1.4rem; right: 1.4rem; bottom: 1.4rem; z-index: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 0.6rem; }
   .tc-pill { font-size: 0.75rem; border: 1px solid rgba(246,246,246,0.6); border-radius: 999px; padding: 0.25rem 0.75rem; }
   .tc-info h2 { font-size: 1.35rem; margin: 0; color: #f6f6f6; }
+  .tc-relacion { font-size: 0.8rem; color: rgba(246,246,246,0.85); }
   .tc-reto { font-size: 0.86rem; font-weight: 300; line-height: 1.5; color: rgba(246,246,246,0.85); }
 
   .tc-testimonios { max-width: 1240px; margin: 0 auto; padding: 5rem 4vw; display: grid; grid-template-columns: 1fr 1.3fr; gap: 3rem; }

@@ -23,7 +23,8 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const en = lang === 'en';
 const ir = (ruta: string) => enlace(lang, ruta);
-const lista = en ? casosEn : casos;
+// Solo la trayectoria: los encargos de clientes (`proyecto`) están en /trabajo/ (página congelada).
+const lista = (en ? casosEn : casos).filter((c) => !c.proyecto);
 
 const redEs = [
   { title: 'Solo entra quien hemos visto trabajar', text: 'Nadie llega a la red por su portfolio. Llega porque hemos comprobado sus resultados en proyectos reales.' },
@@ -125,7 +126,7 @@ const T = en ? {
     'Outside work, I am from Zaragoza, by choice. I am passionate about football: I played it seriously and then coached youth teams, and that taught me to guide a process and help someone improve without them feeling excessive pressure. If something carries the GBT name, I want it to reflect exactly what I think.',
   ],
   linkedin: 'Guillén on LinkedIn',
-  demostrado: 'Where he has worked',
+  demostrado: 'Where he has worked, and who for',
   momentos: [
     ['Guillén Bruna Tricas with the Broco co-founding team', 'Friends who become partners. Or partners who become friends.'],
     ['Guillén Bruna Tricas at the Spain Innovation Summit', 'Events built as a team.'],
@@ -158,7 +159,7 @@ const T = en ? {
     'Fuera del trabajo soy de Zaragoza, por elección. El fútbol me apasiona: lo jugué en serio y luego entrené en categorías base, y eso me enseñó a acompañar un proceso y a conseguir que alguien mejore sin que sienta una exigencia excesiva. Si algo lleva el nombre de GBT, quiero que refleje exactamente lo que pienso.',
   ],
   linkedin: 'LinkedIn de Guillén',
-  demostrado: 'Dónde ha trabajado',
+  demostrado: 'Dónde ha trabajado y para quién',
   momentos: [
     ['Guillén Bruna Tricas junto al equipo cofundador de Broco', 'Amigos que se convierten en socios. O socios que se convierten en amigos.'],
     ['Guillén Bruna Tricas en el Spain Innovation Summit', 'Eventos que se crean en equipo.'],

@@ -13,10 +13,11 @@ interface Props {
   title: string;
   description: string;
   image?: string;
+  imageAlt?: string;
   ogType?: string;
   noindex?: boolean;
 }
-const { title, description, image, ogType, noindex } = Astro.props;
+const { title, description, image, imageAlt, ogType, noindex } = Astro.props;
 const lang = getLang(Astro.url.pathname);
 const t = ui(lang);
 ---
@@ -56,7 +57,7 @@ const t = ui(lang);
       http-equiv="Content-Security-Policy"
       content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.google-analytics.com; font-src 'self'; connect-src 'self' https://www.google-analytics.com https://analytics.google.com https://api.hsforms.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com; base-uri 'self'; object-src 'none';"
     />
-    <SEO title={title} description={description} image={image} ogType={ogType} noindex={noindex} />
+    <SEO title={title} description={description} image={image} imageAlt={imageAlt} ogType={ogType} noindex={noindex} />
     <!-- Google Analytics: se carga solo tras consentimiento, ver CookieConsent.astro -->
   </head>
   <body>
