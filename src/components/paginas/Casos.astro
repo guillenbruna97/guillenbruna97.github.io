@@ -26,7 +26,7 @@ const areas = en ? AREAS_EN : AREAS;
 const logo = (m: string) => (en ? `${m} logo` : `Logo de ${m}`);
 const T = en ? {
   seoTitle: `Real marketing case studies | ${SITE_NAME}`,
-  seoDescription: 'Guillén Bruna’s track record in brand strategy, social media, paid media, web and events: jobs, his own brand and client projects, with his role and the dates.',
+  seoDescription: 'Clients and Guillén Bruna’s track record in brand strategy, social media, paid media, web and events. Each case says which kind it is, with the dates.',
   h1: 'Real cases, real results',
   intro: 'More than five years in marketing and brand, working inside retail and technology companies on a brand of my own and on client projects. The cases are grouped by service, and each one says whether it was a job, my own brand or a client project, with the dates and what we did as a team.',
   banda: 'Cases', filtrar: 'Filter by area', todas: 'All', foto: (c: string) => `Photo of the ${c} case.`,
@@ -34,7 +34,7 @@ const T = en ? {
   contacto: 'Shall we talk<br>about your case?',
 } : {
   seoTitle: `Casos reales de marketing | ${SITE_NAME}`,
-  seoDescription: 'La trayectoria de Guillén Bruna en estrategia de marca, redes sociales, paid media, web y eventos: empleos, una marca propia y encargos de clientes, con el cargo y las fechas.',
+  seoDescription: 'Clientes y trayectoria de Guillén Bruna en estrategia de marca, redes sociales, paid media, web y eventos. Cada caso indica de qué tipo es y sus fechas.',
   h1: 'Casos reales, resultados reales',
   intro: 'Más de cinco años en marketing y marca, dentro de empresas de retail y tecnología con una marca propia y en encargos de clientes. Los casos están ordenados por servicio y cada uno dice si fue un empleo, mi marca o el encargo de un cliente, con las fechas y lo que hicimos en equipo.',
   banda: 'Casos', filtrar: 'Filtrar por área', todas: 'Todas', foto: (c: string) => `Foto del caso de ${c}.`,
@@ -166,6 +166,7 @@ const nombreArea = (slug: string) => areas.find((a) => a.slug === slug)?.name ??
               <span class="tc-info">
                 <span class="tc-pill" data-nombre-inicial={nombreArea(caso.areas[0])}>{nombreArea(caso.areas[0])}</span>
                 <h2>{caso.company}</h2>
+                <span class="tc-relacion">{caso.relacion}</span>
                 <span class="tc-reto">{caso.reto}</span>
               </span>
             </a>
@@ -191,6 +192,7 @@ const nombreArea = (slug: string) => areas.find((a) => a.slug === slug)?.name ??
                   {d?.logo ? <img src={d.logo} alt={logo(caso.company)} loading="lazy" /> : null}
                   <p class="tc-fila-empresa">{caso.company}</p>
                   <p class="tc-fila-sector">{caso.sector}</p>
+                  <p class="tc-fila-sector">{caso.relacion}</p>
                 </div>
                 <div class="tc-fila-que">
                   <h4><a href={ir(`/trabajo/${caso.slug}/`)}>{caso.reto}</a></h4>
@@ -406,6 +408,7 @@ const nombreArea = (slug: string) => areas.find((a) => a.slug === slug)?.name ??
   .tc-info { position: absolute; left: 1.4rem; right: 1.4rem; bottom: 1.4rem; z-index: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 0.6rem; }
   .tc-pill { font-size: 0.75rem; border: 1px solid rgba(246,246,246,0.6); border-radius: 999px; padding: 0.25rem 0.75rem; }
   .tc-info h2 { font-size: 1.35rem; margin: 0; color: #f6f6f6; }
+  .tc-relacion { font-size: 0.8rem; color: rgba(246,246,246,0.85); }
   .tc-reto { font-size: 0.86rem; font-weight: 300; line-height: 1.5; color: rgba(246,246,246,0.85); }
 
   .tc-testimonios { max-width: 1240px; margin: 0 auto; padding: 5rem 4vw; display: grid; grid-template-columns: 1fr 1.3fr; gap: 3rem; }

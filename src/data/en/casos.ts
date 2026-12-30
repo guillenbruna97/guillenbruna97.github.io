@@ -3,11 +3,12 @@ import { casos } from '../casos';
 // Textos en inglés de los casos (2026-10-25). Mismo slug; imagen, áreas y
 // servicios salen del caso español. Sin cifras nuevas.
 type Textos = Pick<(typeof casos)[number],
-  'role' | 'periodo' | 'sector' | 'reto' | 'capacidades' | 'ariaLabel' | 'imageAlt' | 'cardTags' | 'cardHeadline' | 'cardDesc'
+  'relacion' | 'role' | 'periodo' | 'sector' | 'reto' | 'capacidades' | 'ariaLabel' | 'imageAlt' | 'cardTags' | 'cardHeadline' | 'cardDesc'
   | 'cardHighlight' | 'detailTitle' | 'detailDescription' | 'detailTags' | 'detailHeading' | 'skills'> & { company?: string };
 
 const EN: Record<string, Textos> = {
   'zebra-ventures': {
+    relacion: 'Track record, as an employee',
     role: 'Head of Marketing, Growth, Brand and Communication',
     periodo: 'March to December 2026',
     sector: 'Technology and AI, B2B',
@@ -27,6 +28,7 @@ const EN: Record<string, Textos> = {
   },
   'web-integra': {
     company: 'Integra website',
+    relacion: 'GBT Consultoría client',
     role: 'GBT Consultoría project',
     periodo: 'Website launched in October 2026',
     sector: 'Consulting for family businesses, B2B',
@@ -46,6 +48,7 @@ const EN: Record<string, Textos> = {
   },
   'meta-ads-tienda-joyeria': {
     company: 'Online jewellery shop',
+    relacion: 'Own client',
     role: 'My own client, as a team',
     periodo: 'About ten months, from December 2024',
     sector: 'Customisable jewellery, eCommerce',
@@ -65,6 +68,7 @@ const EN: Record<string, Textos> = {
   },
   'redes-tienda-novias': {
     company: 'Bridal boutique',
+    relacion: 'Own client',
     role: 'My own client, as a team',
     periodo: 'November 2024 to August 2025',
     sector: 'Bridal and occasion wear, B2C',
@@ -84,6 +88,7 @@ const EN: Record<string, Textos> = {
   },
   'redes-sector-agrario': {
     company: 'Three agricultural companies',
+    relacion: 'Track record, through a consultancy',
     role: 'As a team, through a consultancy',
     periodo: '2022 to 2023',
     sector: 'Farming, livestock and nurseries, B2B',
@@ -102,6 +107,7 @@ const EN: Record<string, Textos> = {
     skills: ['Editorial calendar', 'Technical writing', 'LinkedIn', 'Instagram and Facebook', 'Team training'],
   },
   integra: {
+    relacion: 'Track record, external collaboration',
     role: 'External collaboration as a digital marketing specialist, serving the consultancy’s clients',
     periodo: 'November 2021 to September 2022',
     sector: 'Consulting, B2B',
@@ -120,6 +126,7 @@ const EN: Record<string, Textos> = {
     skills: ['Digital strategy', 'Communication planning', 'Consulting', 'Social media', 'Web development', 'Service line expansion'],
   },
   broco: {
+    relacion: 'Track record, own brand',
     role: 'Founder',
     periodo: '2020 to 2023',
     sector: 'Fashion, eCommerce, B2C',
@@ -138,6 +145,7 @@ const EN: Record<string, Textos> = {
     skills: ['Brand strategy', 'Naming', 'Visual identity', 'eCommerce', 'Paid advertising', 'Social media', 'Supplier negotiation', 'Business plan', 'Packaging', 'Operations management'],
   },
   'muebles-rey': {
+    relacion: 'Track record, as an employee',
     role: 'Digital marketing technician and community manager, later Head of Social Media, at Grupo Rey Corporación',
     periodo: 'March 2024 to February 2026',
     sector: 'Furniture retail, B2C',
@@ -156,6 +164,7 @@ const EN: Record<string, Textos> = {
     skills: ['Social media strategy', 'Community management', 'Meta Ads', 'Agency selection and management', 'Brand video podcast'],
   },
   'muebles-tuco': {
+    relacion: 'Track record, as an employee',
     role: 'Digital marketing technician and community manager, later Head of Social Media, at Grupo Rey Corporación',
     periodo: 'March 2024 to February 2026',
     sector: 'Furniture retail, B2C',
@@ -174,6 +183,7 @@ const EN: Record<string, Textos> = {
     skills: ['Social media strategy', 'Editorial planning', 'Community management', 'Meta Ads', 'Spot production', 'Opening events'],
   },
   slm: {
+    relacion: 'Track record, as an employee',
     role: 'Digital marketing technician and community manager, later Head of Social Media, at Grupo Rey Corporación',
     periodo: 'March 2024 to February 2026',
     sector: 'Furniture retail, B2C',
