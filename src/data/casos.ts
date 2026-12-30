@@ -28,10 +28,12 @@ import tucoCaseImage from '../assets/casos/tuco-taller-castellon.jpg';
 // propósito cuando el caso es trayectoria y no prueba de un servicio.
 // `areas` usa los slugs de AREAS (data/areas.ts) y enlaza el caso desde la
 // página de cada área que prueba.
+// `relacion` separa en las tarjetas los clientes de la trayectoria.
 export const casos = [
   {
     slug: 'zebra-ventures',
     company: 'Zebra AI Transformation Company',
+    relacion: 'Trayectoria, como empleado',
     role: 'Responsable de marketing, growth, marca y comunicación',
     periodo: 'Marzo a diciembre de 2026',
     services: ['gtm-icp', 'posicionamiento'],
@@ -57,6 +59,7 @@ export const casos = [
     slug: 'web-integra',
     company: 'Web de Integra',
     proyecto: true,
+    relacion: 'Cliente de GBT Consultoría',
     role: 'Proyecto de GBT Consultoría',
     periodo: 'Web publicada en octubre de 2026',
     services: [] as string[],
@@ -87,6 +90,7 @@ export const casos = [
     company: 'Tienda online de joyería',
     proyecto: true,
     cerrado: true,
+    relacion: 'Cliente propio',
     role: 'Cliente propio, en equipo',
     periodo: 'Unos diez meses, desde diciembre de 2024',
     services: [] as string[],
@@ -114,6 +118,7 @@ export const casos = [
     company: 'Boutique de novias',
     proyecto: true,
     cerrado: true,
+    relacion: 'Cliente propio',
     role: 'Cliente propio, en equipo',
     periodo: 'Noviembre de 2024 a agosto de 2025',
     services: [] as string[],
@@ -141,6 +146,7 @@ export const casos = [
     company: 'Tres empresas agrarias',
     proyecto: true,
     cerrado: true,
+    relacion: 'Trayectoria, a través de una consultora',
     role: 'En equipo, a través de una consultora',
     periodo: 'De 2022 a 2023',
     services: [] as string[],
@@ -167,6 +173,7 @@ export const casos = [
     slug: 'integra',
     company: 'Integra Consultoría Gerencial',
     externo: true,
+    relacion: 'Trayectoria, colaboración externa',
     role: 'Colaboración externa como especialista en marketing digital, al servicio de los clientes de la consultora',
     periodo: 'Noviembre de 2021 a septiembre de 2022',
     services: [] as string[],
@@ -197,6 +204,7 @@ export const casos = [
   {
     slug: 'broco',
     company: 'Broco',
+    relacion: 'Trayectoria, marca propia',
     role: 'Fundador',
     periodo: '2020 a 2023',
     services: [] as string[],
@@ -231,6 +239,7 @@ export const casos = [
   {
     slug: 'muebles-rey',
     company: 'Muebles Rey',
+    relacion: 'Trayectoria, como empleado',
     role: 'Técnico de marketing digital y community manager; después, Head of Social Media, en Grupo Rey Corporación',
     periodo: 'Marzo de 2024 a febrero de 2026',
     services: [] as string[],
@@ -254,6 +263,7 @@ export const casos = [
   {
     slug: 'muebles-tuco',
     company: 'Muebles Tuco',
+    relacion: 'Trayectoria, como empleado',
     role: 'Técnico de marketing digital y community manager; después, Head of Social Media, en Grupo Rey Corporación',
     periodo: 'Marzo de 2024 a febrero de 2026',
     services: [] as string[],
@@ -279,6 +289,7 @@ export const casos = [
   {
     slug: 'slm',
     company: 'SLM',
+    relacion: 'Trayectoria, como empleado',
     role: 'Técnico de marketing digital y community manager; después, Head of Social Media, en Grupo Rey Corporación',
     periodo: 'Marzo de 2024 a febrero de 2026',
     services: [] as string[],
